@@ -19,3 +19,7 @@ __pycache__/
 outputs/*.zip
 outputs/training-status.json
 artifacts/downloads/
+
+outputs/github-full-*/
+outputs/github-upload-result.json
+outputs/github-archive-verification.json
