@@ -6,6 +6,8 @@
 
 ## 오늘 작업 전체 보관
 
+[최초 요구사항](docs/ORIGINAL-REQUIREMENTS.md) · [오늘 작업 기록](docs/WORKLOG-2026-09-17.md) · [모델·데이터 다운로드](https://github.com/woohyun5689/-AI/releases/tag/codecheck-2026-09-17)
+
 서비스 소스, 로컬 AI, 학습 자료 및 실제 QLoRA 학습 결과를 함께 정리했습니다. [전체 파일 구성·다운로드·복원 안내](artifacts/README.md)에서 확인하세요. 모델과 데이터 등 대용량 파일은 GitHub 릴리스에 분리합니다. [학습 결과](outputs/AI-1차학습-결과.md)와 [재학습 안내](training/README.md)를 포함합니다.
 
 ## 서비스용 AI — Windows

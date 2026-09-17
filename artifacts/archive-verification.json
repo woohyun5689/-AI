@@ -1,0 +1,14 @@
+{
+  "state": "passed",
+  "archiveFiles": 779,
+  "verifiedModels": [
+    ".local-ai/models/blobs/sha256-60e05f2100071479f596b964f89f510f057ce397ea22f2833a0cfe029bfc2463",
+    "work/training-model/Qwen2.5-Coder-7B-Instruct-bnb-4bit/model.safetensors",
+    "work/training-pilot/run-001/checkpoint-0064/adapter_model.safetensors"
+  ],
+  "restoreTests": [
+    "valid multipart archive",
+    "corrupt hash rejected",
+    "path traversal rejected"
+  ]
+}
