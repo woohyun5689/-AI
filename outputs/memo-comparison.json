@@ -1,0 +1,23 @@
+[
+  {
+    "testId": "TEST-001",
+    "title": "저장한 메모가 목록에 표시됨",
+    "before": "passed",
+    "after": "passed",
+    "change": "통과 유지"
+  },
+  {
+    "testId": "TEST-002",
+    "title": "새로고침 후 메모 유지",
+    "before": "failed",
+    "after": "passed",
+    "change": "해결된 실패"
+  },
+  {
+    "testId": "TEST-003",
+    "title": "빈 메모와 공백 메모 저장 방지",
+    "before": "passed",
+    "after": "passed",
+    "change": "통과 유지"
+  }
+]

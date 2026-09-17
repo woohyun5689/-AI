@@ -1,0 +1,21 @@
+{
+  "packageFilesVerified": 33,
+  "runtime": "fresh npm ci --omit=dev",
+  "browser": "153.0.8010.12",
+  "proxy": "local route simulation only; no external DNS/TLS/IIS verification",
+  "origin": "https://server.lionwolfgang.cloud",
+  "before": [
+    "passed",
+    "failed",
+    "passed"
+  ],
+  "after": [
+    "passed",
+    "passed",
+    "passed"
+  ],
+  "planHash": "b1fe8abce6e1cde658ea9ccc84d410c2073146f4cf7dca43144db769c92c77e4",
+  "secureCookie": true,
+  "crossOriginRejected": true,
+  "pageErrors": []
+}

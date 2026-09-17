@@ -1,0 +1,104 @@
+{
+  "model": "local:qwen2.5-coder:7b",
+  "generationMs": 17689,
+  "manuallyAuthoredPlan": false,
+  "registeredBuiltin": false,
+  "bug": [
+    {
+      "testId": "TEST-001",
+      "requirementId": "REQ-001",
+      "title": "증가 버튼 클릭 후 숫자가 1로 바뀌어야 한다",
+      "status": "failed",
+      "message": "승인된 기대값과 실제 관찰값이 다릅니다.",
+      "durationMs": 6041,
+      "assertions": 0,
+      "steps": [
+        {
+          "index": 0,
+          "op": "openApp",
+          "status": "passed",
+          "message": "실행 완료",
+          "durationMs": 103
+        },
+        {
+          "index": 1,
+          "op": "click",
+          "status": "passed",
+          "message": "실행 완료",
+          "durationMs": 68
+        },
+        {
+          "index": 2,
+          "op": "assertText",
+          "status": "failed",
+          "message": "승인된 기대값과 실제 관찰값이 다릅니다.",
+          "durationMs": 5029,
+          "expected": "1",
+          "actual": "2"
+        }
+      ],
+      "console": [],
+      "before": "TEST-001-before.png",
+      "after": "TEST-001-after.png"
+    }
+  ],
+  "fixed": [
+    {
+      "testId": "TEST-001",
+      "requirementId": "REQ-001",
+      "title": "증가 버튼 클릭 후 숫자가 1로 바뀌어야 한다",
+      "status": "passed",
+      "message": "승인된 단계와 assertion을 모두 확인했습니다.",
+      "durationMs": 369,
+      "assertions": 1,
+      "steps": [
+        {
+          "index": 0,
+          "op": "openApp",
+          "status": "passed",
+          "message": "실행 완료",
+          "durationMs": 59
+        },
+        {
+          "index": 1,
+          "op": "click",
+          "status": "passed",
+          "message": "실행 완료",
+          "durationMs": 57
+        },
+        {
+          "index": 2,
+          "op": "assertText",
+          "status": "passed",
+          "message": "실행 완료",
+          "durationMs": 4,
+          "expected": "1",
+          "actual": "1"
+        }
+      ],
+      "console": [],
+      "before": "TEST-001-before.png",
+      "after": "TEST-001-after.png"
+    }
+  ],
+  "samePlanHash": "6139d2e17e257adca86b62f98d1d02f23e1d1ddee7e55906d4cb3ba1b90b0449",
+  "explanation": {
+    "observations": [
+      {
+        "testId": "TEST-001",
+        "text": "증가 버튼 클릭 후 숫자가 1로 바뀌어야 한다: 승인된 기대값과 실제 관찰값이 다릅니다. 기대값 \"1\" / 실제값 \"2\""
+      }
+    ],
+    "causes": [
+      {
+        "testId": "TEST-001",
+        "hypothesis": "app.js 파일에서 버튼 클릭 이벤트 핸들러가 숫자를 2씩 증가시킵니다.",
+        "suggestion": "app.js 파일에서 버튼 클릭 이벤트 핸들러를 수정하여 숫자를 1씩 증가시킵니다.",
+        "file": null,
+        "line": null
+      }
+    ]
+  },
+  "pageErrors": [],
+  "domain": "HTTPS proxy simulated locally; remote server not contacted"
+}

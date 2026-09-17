@@ -1,0 +1,8 @@
+*
+!package.json
+!package-lock.json
+!dist/
+!dist/server/
+!dist/server/**
+!runner/
+!runner/Dockerfile

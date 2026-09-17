@@ -1,0 +1,12 @@
+{
+  "uploadedFiles": 3,
+  "registeredBuiltin": false,
+  "runtime": "Chromium 153.0.8010.12 · Playwright 1.63.0 · engine-v1 · browser",
+  "before": "passed",
+  "after": "failed",
+  "expected": "1",
+  "actual": "2",
+  "samePlanHash": "db9e3fc82db3ae15ae294a7012bc388066dc02c250e21623829a4d3a9a2a3b43",
+  "pageErrors": [],
+  "externalDomain": "local proxy simulation only"
+}

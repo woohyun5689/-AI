@@ -1,0 +1,32 @@
+{
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "source": "증가 버튼을 누르면 숫자가 1 증가해야 한다.",
+      "behavior": "증가 버튼을 누르면 숫자가 1 증가해야 한다.",
+      "status": "testable",
+      "reason": "",
+      "questions": []
+    }
+  ],
+  "tests": [
+    {
+      "testId": "TEST-001",
+      "requirementId": "REQ-001",
+      "title": "사용자 카운터 증가",
+      "preconditions": ["fresh_context"],
+      "inputs": [],
+      "expected": "숫자 1 표시",
+      "steps": [
+        { "op": "openApp" },
+        { "op": "click", "target": { "by": "css", "value": "#increment" } },
+        {
+          "op": "assertText",
+          "target": { "by": "css", "value": "#count" },
+          "value": "1",
+          "match": "exact"
+        }
+      ]
+    }
+  ]
+}

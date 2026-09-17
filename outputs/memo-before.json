@@ -1,0 +1,553 @@
+{
+  "product": "CodeCheck",
+  "scope": "승인된 정적 웹앱 검사만 검증합니다. 버그 부재나 전체 안전성을 보증하지 않습니다.",
+  "summary": {
+    "passed": 2,
+    "failed": 1,
+    "inconclusive": 0,
+    "not_run": 0
+  },
+  "run": {
+    "id": "f6179cd2-b865-41cc-8372-02fdba8bdf96",
+    "revisionId": "6d4a36e7-b2b7-4b7b-8382-e3298ece6200",
+    "planId": "07af4036-ac29-42a2-b8cd-ff3237bf4362",
+    "codeHash": "e37ca72620cc3f716592581363c0fbfc9fafc0435259b8be2135090c2051c3cf",
+    "planHash": "b1fe8abce6e1cde658ea9ccc84d410c2073146f4cf7dca43144db769c92c77e4",
+    "requirementsVersion": "7965dec1cabf2a5d88b6468cbf08f3f1ce237d8234f7dbc0d98336113610bd16",
+    "environment": "Chromium 153.0.8010.12 · Playwright 1.63.0 · engine-v1 · builtin",
+    "state": "completed",
+    "createdAt": "2026-09-17T02:19:55.573Z",
+    "results": [
+      {
+        "testId": "TEST-001",
+        "requirementId": "REQ-001",
+        "title": "저장한 메모가 목록에 표시됨",
+        "status": "passed",
+        "message": "승인된 단계와 assertion을 모두 확인했습니다.",
+        "durationMs": 429,
+        "assertions": 1,
+        "steps": [
+          {
+            "index": 0,
+            "op": "openApp",
+            "status": "passed",
+            "message": "실행 완료",
+            "durationMs": 46
+          },
+          {
+            "index": 1,
+            "op": "fill",
+            "status": "passed",
+            "message": "실행 완료",
+            "durationMs": 26
+          },
+          {
+            "index": 2,
+            "op": "click",
+            "status": "passed",
+            "message": "실행 완료",
+            "durationMs": 44
+          },
+          {
+            "index": 3,
+            "op": "assertText",
+            "status": "passed",
+            "message": "실행 완료",
+            "durationMs": 5,
+            "expected": "테스트 메모",
+            "actual": "테스트 메모"
+          }
+        ],
+        "console": [],
+        "before": "TEST-001-before.png",
+        "after": "TEST-001-after.png"
+      },
+      {
+        "testId": "TEST-002",
+        "requirementId": "REQ-002",
+        "title": "새로고침 후 메모 유지",
+        "status": "failed",
+        "message": "승인된 기대값과 실제 관찰값이 다릅니다.",
+        "durationMs": 5362,
+        "assertions": 1,
+        "steps": [
+          {
+            "index": 0,
+            "op": "openApp",
+            "status": "passed",
+            "message": "실행 완료",
+            "durationMs": 33
+          },
+          {
+            "index": 1,
+            "op": "fill",
+            "status": "passed",
+            "message": "실행 완료",
+            "durationMs": 22
+          },
+          {
+            "index": 2,
+            "op": "click",
+            "status": "passed",
+            "message": "실행 완료",
+            "durationMs": 34
+          },
+          {
+            "index": 3,
+            "op": "assertText",
+            "status": "passed",
+            "message": "실행 완료",
+            "durationMs": 4,
+            "expected": "테스트 메모",
+            "actual": "테스트 메모"
+          },
+          {
+            "index": 4,
+            "op": "reload",
+            "status": "passed",
+            "message": "실행 완료",
+            "durationMs": 19
+          },
+          {
+            "index": 5,
+            "op": "assertText",
+            "status": "failed",
+            "message": "승인된 기대값과 실제 관찰값이 다릅니다.",
+            "durationMs": 5046,
+            "expected": "테스트 메모",
+            "actual": ""
+          }
+        ],
+        "console": [],
+        "before": "TEST-002-before.png",
+        "checkpoints": [
+          {
+            "name": "TEST-002-step-5.png",
+            "label": "새로고침 직전",
+            "step": 5
+          }
+        ],
+        "after": "TEST-002-after.png"
+      },
+      {
+        "testId": "TEST-003",
+        "requirementId": "REQ-003",
+        "title": "빈 메모와 공백 메모 저장 방지",
+        "status": "passed",
+        "message": "승인된 단계와 assertion을 모두 확인했습니다.",
+        "durationMs": 300,
+        "assertions": 2,
+        "steps": [
+          {
+            "index": 0,
+            "op": "openApp",
+            "status": "passed",
+            "message": "실행 완료",
+            "durationMs": 32
+          },
+          {
+            "index": 1,
+            "op": "click",
+            "status": "passed",
+            "message": "실행 완료",
+            "durationMs": 39
+          },
+          {
+            "index": 2,
+            "op": "assertCount",
+            "status": "passed",
+            "message": "실행 완료",
+            "durationMs": 4,
+            "expected": 0,
+            "actual": 0
+          },
+          {
+            "index": 3,
+            "op": "fill",
+            "status": "passed",
+            "message": "실행 완료",
+            "durationMs": 7
+          },
+          {
+            "index": 4,
+            "op": "click",
+            "status": "passed",
+            "message": "실행 완료",
+            "durationMs": 39
+          },
+          {
+            "index": 5,
+            "op": "assertCount",
+            "status": "passed",
+            "message": "실행 완료",
+            "durationMs": 1,
+            "expected": 0,
+            "actual": 0
+          }
+        ],
+        "console": [],
+        "before": "TEST-003-before.png",
+        "after": "TEST-003-after.png"
+      }
+    ],
+    "events": [
+      {
+        "time": "2026-09-17T02:19:55.573Z",
+        "type": "queued",
+        "message": "실행 대기열에 등록했습니다."
+      },
+      {
+        "time": "2026-09-17T02:19:55.580Z",
+        "type": "event",
+        "message": "실행 프로세스 시작 · 동시 실행 1개"
+      },
+      {
+        "time": "2026-09-17T02:19:56.665Z",
+        "type": "step",
+        "message": "저장한 메모가 목록에 표시됨: 새 브라우저 컨텍스트 생성",
+        "testId": "TEST-001"
+      },
+      {
+        "time": "2026-09-17T02:19:56.881Z",
+        "type": "step",
+        "message": "1/4 openApp 시작",
+        "testId": "TEST-001"
+      },
+      {
+        "time": "2026-09-17T02:19:56.989Z",
+        "type": "step",
+        "message": "2/4 fill 시작",
+        "testId": "TEST-001"
+      },
+      {
+        "time": "2026-09-17T02:19:57.015Z",
+        "type": "step",
+        "message": "3/4 click 시작",
+        "testId": "TEST-001"
+      },
+      {
+        "time": "2026-09-17T02:19:57.058Z",
+        "type": "step",
+        "message": "4/4 assertText 시작",
+        "testId": "TEST-001"
+      },
+      {
+        "time": "2026-09-17T02:19:57.092Z",
+        "type": "result",
+        "message": "저장한 메모가 목록에 표시됨: passed",
+        "testId": "TEST-001"
+      },
+      {
+        "time": "2026-09-17T02:19:57.103Z",
+        "type": "step",
+        "message": "새로고침 후 메모 유지: 새 브라우저 컨텍스트 생성",
+        "testId": "TEST-002"
+      },
+      {
+        "time": "2026-09-17T02:19:57.190Z",
+        "type": "step",
+        "message": "1/6 openApp 시작",
+        "testId": "TEST-002"
+      },
+      {
+        "time": "2026-09-17T02:19:57.269Z",
+        "type": "step",
+        "message": "2/6 fill 시작",
+        "testId": "TEST-002"
+      },
+      {
+        "time": "2026-09-17T02:19:57.290Z",
+        "type": "step",
+        "message": "3/6 click 시작",
+        "testId": "TEST-002"
+      },
+      {
+        "time": "2026-09-17T02:19:57.324Z",
+        "type": "step",
+        "message": "4/6 assertText 시작",
+        "testId": "TEST-002"
+      },
+      {
+        "time": "2026-09-17T02:19:57.353Z",
+        "type": "step",
+        "message": "5/6 reload 시작",
+        "testId": "TEST-002"
+      },
+      {
+        "time": "2026-09-17T02:19:57.371Z",
+        "type": "step",
+        "message": "6/6 assertText 시작",
+        "testId": "TEST-002"
+      },
+      {
+        "time": "2026-09-17T02:20:02.454Z",
+        "type": "result",
+        "message": "새로고침 후 메모 유지: failed",
+        "testId": "TEST-002"
+      },
+      {
+        "time": "2026-09-17T02:20:02.462Z",
+        "type": "step",
+        "message": "빈 메모와 공백 메모 저장 방지: 새 브라우저 컨텍스트 생성",
+        "testId": "TEST-003"
+      },
+      {
+        "time": "2026-09-17T02:20:02.554Z",
+        "type": "step",
+        "message": "1/6 openApp 시작",
+        "testId": "TEST-003"
+      },
+      {
+        "time": "2026-09-17T02:20:02.634Z",
+        "type": "step",
+        "message": "2/6 click 시작",
+        "testId": "TEST-003"
+      },
+      {
+        "time": "2026-09-17T02:20:02.672Z",
+        "type": "step",
+        "message": "3/6 assertCount 시작",
+        "testId": "TEST-003"
+      },
+      {
+        "time": "2026-09-17T02:20:02.676Z",
+        "type": "step",
+        "message": "4/6 fill 시작",
+        "testId": "TEST-003"
+      },
+      {
+        "time": "2026-09-17T02:20:02.683Z",
+        "type": "step",
+        "message": "5/6 click 시작",
+        "testId": "TEST-003"
+      },
+      {
+        "time": "2026-09-17T02:20:02.722Z",
+        "type": "step",
+        "message": "6/6 assertCount 시작",
+        "testId": "TEST-003"
+      },
+      {
+        "time": "2026-09-17T02:20:02.753Z",
+        "type": "result",
+        "message": "빈 메모와 공백 메모 저장 방지: passed",
+        "testId": "TEST-003"
+      },
+      {
+        "time": "2026-09-17T02:20:02.834Z",
+        "type": "finished",
+        "message": "모든 예약 검사 처리가 완료되었습니다."
+      }
+    ],
+    "finishedAt": "2026-09-17T02:20:02.834Z"
+  },
+  "plan": {
+    "id": "07af4036-ac29-42a2-b8cd-ff3237bf4362",
+    "revisionId": "6d4a36e7-b2b7-4b7b-8382-e3298ece6200",
+    "requirementsVersion": "7965dec1cabf2a5d88b6468cbf08f3f1ce237d8234f7dbc0d98336113610bd16",
+    "plan": {
+      "requirements": [
+        {
+          "id": "REQ-001",
+          "source": "메모를 저장하면 목록에 표시된다.",
+          "behavior": "메모를 저장하면 목록에 표시된다.",
+          "status": "testable",
+          "reason": "",
+          "questions": []
+        },
+        {
+          "id": "REQ-002",
+          "source": "새로고침해도 저장한 메모가 남는다.",
+          "behavior": "새로고침해도 저장한 메모가 남는다.",
+          "status": "testable",
+          "reason": "",
+          "questions": []
+        },
+        {
+          "id": "REQ-003",
+          "source": "빈 문자열과 공백만 있는 메모는 저장되지 않는다.",
+          "behavior": "빈 문자열과 공백만 있는 메모는 저장되지 않는다.",
+          "status": "testable",
+          "reason": "",
+          "questions": []
+        }
+      ],
+      "tests": [
+        {
+          "testId": "TEST-001",
+          "requirementId": "REQ-001",
+          "title": "저장한 메모가 목록에 표시됨",
+          "preconditions": [
+            "fresh_context"
+          ],
+          "inputs": [
+            "테스트 메모"
+          ],
+          "expected": "목록에 테스트 메모가 포함됨",
+          "steps": [
+            {
+              "op": "openApp"
+            },
+            {
+              "op": "fill",
+              "target": {
+                "by": "label",
+                "value": "메모 내용"
+              },
+              "value": "테스트 메모"
+            },
+            {
+              "op": "click",
+              "target": {
+                "by": "role",
+                "role": "button",
+                "name": "저장"
+              }
+            },
+            {
+              "op": "assertText",
+              "target": {
+                "by": "testId",
+                "value": "memo-list"
+              },
+              "value": "테스트 메모",
+              "match": "contains"
+            }
+          ]
+        },
+        {
+          "testId": "TEST-002",
+          "requirementId": "REQ-002",
+          "title": "새로고침 후 메모 유지",
+          "preconditions": [
+            "fresh_context"
+          ],
+          "inputs": [
+            "테스트 메모"
+          ],
+          "expected": "새로고침한 뒤에도 테스트 메모가 포함됨",
+          "steps": [
+            {
+              "op": "openApp"
+            },
+            {
+              "op": "fill",
+              "target": {
+                "by": "label",
+                "value": "메모 내용"
+              },
+              "value": "테스트 메모"
+            },
+            {
+              "op": "click",
+              "target": {
+                "by": "role",
+                "role": "button",
+                "name": "저장"
+              }
+            },
+            {
+              "op": "assertText",
+              "target": {
+                "by": "testId",
+                "value": "memo-list"
+              },
+              "value": "테스트 메모",
+              "match": "contains"
+            },
+            {
+              "op": "reload"
+            },
+            {
+              "op": "assertText",
+              "target": {
+                "by": "testId",
+                "value": "memo-list"
+              },
+              "value": "테스트 메모",
+              "match": "contains"
+            }
+          ]
+        },
+        {
+          "testId": "TEST-003",
+          "requirementId": "REQ-003",
+          "title": "빈 메모와 공백 메모 저장 방지",
+          "preconditions": [
+            "fresh_context"
+          ],
+          "inputs": [
+            "",
+            "   "
+          ],
+          "expected": "목록의 항목 수가 0개",
+          "steps": [
+            {
+              "op": "openApp"
+            },
+            {
+              "op": "click",
+              "target": {
+                "by": "role",
+                "role": "button",
+                "name": "저장"
+              }
+            },
+            {
+              "op": "assertCount",
+              "target": {
+                "by": "css",
+                "value": "[data-testid=\"memo-list\"] li"
+              },
+              "value": 0
+            },
+            {
+              "op": "fill",
+              "target": {
+                "by": "label",
+                "value": "메모 내용"
+              },
+              "value": "   "
+            },
+            {
+              "op": "click",
+              "target": {
+                "by": "role",
+                "role": "button",
+                "name": "저장"
+              }
+            },
+            {
+              "op": "assertCount",
+              "target": {
+                "by": "css",
+                "value": "[data-testid=\"memo-list\"] li"
+              },
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    "planHash": "b1fe8abce6e1cde658ea9ccc84d410c2073146f4cf7dca43144db769c92c77e4",
+    "approved": true,
+    "warnings": [
+      "TEST-003: {\"by\":\"css\",\"value\":\"[data-testid=\\\"memo-list\\\"] li\"} 대상은 정적 HTML에서 확인되지 않았습니다. 동적 생성 대상인지 승인 전에 확인하세요."
+    ],
+    "provider": "demo",
+    "createdAt": "2026-09-17T02:19:55.463Z"
+  },
+  "revision": {
+    "id": "6d4a36e7-b2b7-4b7b-8382-e3298ece6200",
+    "createdAt": "2026-09-17T02:19:55.297Z",
+    "label": "메모장 · 내장 버그 버전",
+    "requirements": "메모를 저장하면 목록에 표시된다.\n새로고침해도 저장한 메모가 남는다.\n빈 문자열과 공백만 있는 메모는 저장되지 않는다.",
+    "requirementsVersion": "7965dec1cabf2a5d88b6468cbf08f3f1ce237d8234f7dbc0d98336113610bd16",
+    "codeHash": "e37ca72620cc3f716592581363c0fbfc9fafc0435259b8be2135090c2051c3cf",
+    "builtin": {
+      "id": "memo",
+      "variant": "bug"
+    },
+    "findings": []
+  }
+}

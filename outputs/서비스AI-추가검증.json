@@ -1,0 +1,163 @@
+{
+  "formElapsedMs": 14933,
+  "formPlan": {
+    "requirements": [
+      {
+        "id": "REQ-001",
+        "source": "이름에 공백 세 칸을 입력하고 제출 버튼을 누르면 결과에 '이름을 입력하세요'가 표시되어야 한다.",
+        "behavior": "이름에 공백 세 칸을 입력하고 제출 버튼을 누르면 결과에 '이름을 입력하세요'가 표시되어야 한다.",
+        "status": "testable",
+        "reason": "",
+        "questions": []
+      }
+    ],
+    "tests": [
+      {
+        "testId": "TEST-001",
+        "requirementId": "REQ-001",
+        "title": "공백 세 칸 입력 후 제출 버튼 클릭",
+        "preconditions": [
+          "fresh_context"
+        ],
+        "inputs": [
+          "   "
+        ],
+        "expected": "결과에 '이름을 입력하세요'가 표시되어야 함",
+        "steps": [
+          {
+            "op": "openApp"
+          },
+          {
+            "op": "fill",
+            "target": {
+              "by": "css",
+              "value": "#name"
+            },
+            "value": "   "
+          },
+          {
+            "op": "click",
+            "target": {
+              "by": "css",
+              "value": "#submit"
+            }
+          },
+          {
+            "op": "assertText",
+            "target": {
+              "by": "css",
+              "value": "#result"
+            },
+            "value": "이름을 입력하세요",
+            "match": "exact"
+          }
+        ]
+      }
+    ]
+  },
+  "formBug": [
+    {
+      "testId": "TEST-001",
+      "requirementId": "REQ-001",
+      "title": "공백 세 칸 입력 후 제출 버튼 클릭",
+      "status": "failed",
+      "message": "승인된 기대값과 실제 관찰값이 다릅니다.",
+      "durationMs": 6089,
+      "assertions": 0,
+      "steps": [
+        {
+          "index": 0,
+          "op": "openApp",
+          "status": "passed",
+          "message": "실행 완료",
+          "durationMs": 277
+        },
+        {
+          "index": 1,
+          "op": "fill",
+          "status": "passed",
+          "message": "실행 완료",
+          "durationMs": 22
+        },
+        {
+          "index": 2,
+          "op": "click",
+          "status": "passed",
+          "message": "실행 완료",
+          "durationMs": 146
+        },
+        {
+          "index": 3,
+          "op": "assertText",
+          "status": "failed",
+          "message": "승인된 기대값과 실제 관찰값이 다릅니다.",
+          "durationMs": 5055,
+          "expected": "이름을 입력하세요",
+          "actual": "제출 완료"
+        }
+      ],
+      "console": [],
+      "before": "TEST-001-before.png",
+      "after": "TEST-001-after.png"
+    }
+  ],
+  "formFixed": [
+    {
+      "testId": "TEST-001",
+      "requirementId": "REQ-001",
+      "title": "공백 세 칸 입력 후 제출 버튼 클릭",
+      "status": "passed",
+      "message": "승인된 단계와 assertion을 모두 확인했습니다.",
+      "durationMs": 456,
+      "assertions": 1,
+      "steps": [
+        {
+          "index": 0,
+          "op": "openApp",
+          "status": "passed",
+          "message": "실행 완료",
+          "durationMs": 167
+        },
+        {
+          "index": 1,
+          "op": "fill",
+          "status": "passed",
+          "message": "실행 완료",
+          "durationMs": 22
+        },
+        {
+          "index": 2,
+          "op": "click",
+          "status": "passed",
+          "message": "실행 완료",
+          "durationMs": 35
+        },
+        {
+          "index": 3,
+          "op": "assertText",
+          "status": "passed",
+          "message": "실행 완료",
+          "durationMs": 3,
+          "expected": "이름을 입력하세요",
+          "actual": "이름을 입력하세요"
+        }
+      ],
+      "console": [],
+      "before": "TEST-001-before.png",
+      "after": "TEST-001-after.png"
+    }
+  ],
+  "unsupported": {
+    "requirements": [
+      {
+        "id": "REQ-001",
+        "source": "가입 정보가 서버 데이터베이스에 영구 저장되어야 한다.",
+        "behavior": "가입 정보가 서버 데이터베이스에 영구 저장되어야 한다.",
+        "status": "unsupported",
+        "reason": "The requirement specifies that user information should be permanently stored in a server database. However, the provided code only increments a counter on the client side and does not interact with any server or database.",
+        "questions": []
+      }
+    ],
+    "tests": []
+  }
+}
