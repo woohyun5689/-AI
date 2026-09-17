@@ -56,3 +56,32 @@ work/training-venv/Scripts/python.exe -u training/train_pilot.py
 완료 후 `final_validation_loss`가 낮아졌더라도 작은 코드 변경 표본에서의 teacher-forced loss 결과입니다. 실제 코드 수정 성공률, 한국어 요구사항 이해, 검사 계획의 정확도, 이전 기능 유지 여부는 별도 평가가 필요합니다.
 
 공식 참고: [PEFT 4비트 학습 안내](https://huggingface.co/docs/peft/developer_guides/quantization), [학습용 체크포인트](https://huggingface.co/unsloth/Qwen2.5-Coder-7B-Instruct-bnb-4bit), [bitsandbytes 설치](https://huggingface.co/docs/bitsandbytes/installation).
+
+## 로컬 검수 AI 테스트 (현재 기본 동작)
+
+`training/TEST-AI.cmd`를 실행하고 http://127.0.0.1:3002/ 를 엽니다. 코드를 입력하면 오류 위치, 원인, 영향, 수정 대안과 회귀 테스트 시나리오를 요청합니다. 208줄 할 일 앱 예제를 포함합니다.
+
+현재 기본 선택은 기존 생성/수정용 어댑터를 비활성화한 기반 모델 + 검토 지침입니다. 검수 전용 추가 학습이 완료된 모델이 아닙니다. 기존 어댑터는 비교용으로만 선택할 수 있습니다. 입력 6,144토큰, 출력 2,048토큰, 240초 제한이며 입력을 임의로 자르지 않습니다. 코드와 답변을 서버에서 실행하거나 저장하지 않습니다. 기존 3001 서비스와 별도로 실행합니다.
+
+검수 학습 데이터의 형식, 현재 상태 및 평가 기준은 [REVIEW-AI.md](REVIEW-AI.md)를 따릅니다.
+
+## 과거 실험: 200줄 이상 전체 코드 작성 학습
+
+짧은 코드 수정과 별도로 `work/training-long`에 전체 코드 작성 자료·학습 결과를 보관합니다. 기존 `work/training-pilot`은 유지합니다.
+
+```powershell
+work/training-venv/Scripts/python.exe training/collect_long_code.py
+work/training-venv/Scripts/python.exe training/prepare_long_generation.py
+training/TRAIN-LONG.cmd
+```
+
+- 자료: CodeFeedback-Filtered-Instruction 고정 리비전 `a08c213a9748c66c15d0225814be80a2e77adf4a`. 다운로드 파일의 고정 SHA-256 확인. 원본 데이터 카드 및 원래 자료 종류를 유지합니다.
+- 선별: 한 구현이 200줄 이상, 비어 있지 않은 줄 120개 이상. 코드 블록이 여러 개인 답변·일부 미완성 표시·비밀값 패턴·중복·2,048토큰 초과 사례를 제외합니다. 정답을 길이에 맞춰 자르거나 빈 줄로 늘리지 않습니다.
+- JavaScript는 Acorn, HTML은 문서 범위와 인라인 JS 구문을 점검합니다. 외부 스크립트·스타일 파일이 필요한 HTML은 제외합니다. 코드의 실행 결과나 모든 요구사항 충족까지 검증한 정답 데이터는 아닙니다.
+- 코드와 요구사항의 5-token shingle 유사도가 0.55 이상인 자료를 같은 그룹으로 묶어 분리합니다. 학습 32건(202~298줄), 검증 5건. 학습 자료 중 HTML 문서 28개와 JavaScript 프로그램 4개입니다.
+- 기존 짧은 코드 학습 어댑터 `checkpoint-0064`에서 추가 학습을 시작합니다. rank 8 / 학습률 5e-5 / 배치 1 × 누적 2 / 16 optimizer steps로 32건을 한 번 처리합니다. 새로운 최대 길이는 입력과 정답 합계 2,048토큰입니다.
+- 상태: `outputs/training-long-status.json`. 모델: `work/training-long/run-001/checkpoint-0016`. 재개: `training/RESUME-LONG.cmd`. 기존 결과를 덮어쓰기 위해 자동 삭제하지 않습니다. 중지 요청은 실행 폴더에 `STOP` 파일을 만들며, 재개 전 이 표시를 제거해야 합니다.
+
+이 실험은 코드 생성 방향으로 진행됐으며 현재 목표인 오류 검수 학습과 다릅니다. `TEST-AI.cmd`는 현재 검토 화면을 열며, 긴 코드 어댑터는 비교용으로만 로드합니다. 200줄 학습 사례를 봤다는 사실만으로 모든 요구사항에 200줄 이상의 올바른 프로그램을 생성한다고 보장하지 않습니다. 빈 줄·반복으로 길이만 늘리는 것을 목표로 하지 않습니다.
+
+데이터 설명: https://huggingface.co/datasets/m-a-p/CodeFeedback-Filtered-Instruction

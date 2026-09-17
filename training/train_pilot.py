@@ -49,6 +49,7 @@ def request_stop(*_):
     stop_requested = True
 
 def main():
+    global DATA, OUT, STATUS
     import torch
     from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
     from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -56,7 +57,21 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--steps', type=int, default=64)
     parser.add_argument('--resume', action='store_true')
+    parser.add_argument('--data-dir', type=pathlib.Path, default=DATA)
+    parser.add_argument('--output-dir', type=pathlib.Path, default=OUT)
+    parser.add_argument('--status-file', type=pathlib.Path, default=STATUS)
+    parser.add_argument('--max-length', type=int, default=768)
+    parser.add_argument('--initial-adapter', type=pathlib.Path)
     args = parser.parse_args()
+    DATA, OUT, STATUS = args.data_dir.resolve(), args.output_dir.resolve(), args.status_file.resolve()
+    if not DATA.is_relative_to(ROOT / 'work') or not OUT.is_relative_to(ROOT / 'work'):
+        raise ValueError('Training data and output must stay in the project work directory')
+    if DATA == OUT or not STATUS.is_relative_to(ROOT):
+        raise ValueError('Use separate data/output directories and a project-local status file')
+    if not 128 <= args.max_length <= 4096:
+        raise ValueError('max-length must be between 128 and 4096; examples are never truncated')
+    if args.resume and args.initial_adapter:
+        raise ValueError('Use either resume or initial-adapter, not both')
     if args.steps < 1 or args.steps > 1024:
         raise ValueError('steps must be between 1 and 1024')
     if not torch.cuda.is_available():
@@ -88,6 +103,10 @@ def main():
         if file_hash(MODEL / 'model.safetensors') != EXPECTED_MODEL_HASH:
             raise RuntimeError('Model SHA-256 does not match the pinned upstream weight file.')
         dataset = json.loads((DATA / 'dataset.json').read_text(encoding='utf-8'))
+        if dataset.get('max_sequence_length') != args.max_length:
+            raise ValueError('Dataset sequence length does not match the requested training configuration')
+        state['task'] = dataset.get('task', 'code_edit_pilot')
+        state['run'] = OUT.name
         for split in ['train', 'validation']:
             if file_hash(DATA / f'{split}.jsonl') != dataset['splits'][split]['sha256']:
                 raise RuntimeError(f'{split} data integrity check failed')
@@ -96,7 +115,7 @@ def main():
         with (DATA / 'validation.jsonl').open(encoding='utf-8') as source:
             validation = [json.loads(line) for line in source]
         for row in train + validation:
-            assert len(row['input_ids']) == len(row['labels']) <= 768
+            assert len(row['input_ids']) == len(row['labels']) <= args.max_length
             assert any(label != -100 for label in row['labels'])
             assert row['licenseAudit']['sha256'] == file_hash(DATA / row['licenseAudit']['file'])
         assert not {r['repositoryGroup'] for r in train}.intersection(r['repositoryGroup'] for r in validation)
@@ -106,7 +125,13 @@ def main():
         torch.set_num_threads(4)
         torch.backends.cuda.matmul.allow_tf32 = True
         versions = {name: importlib.metadata.version(name) for name in ['torch', 'transformers', 'peft', 'accelerate', 'bitsandbytes', 'safetensors']}
-        config = {'steps': args.steps, 'micro_batch_size': 1, 'gradient_accumulation': 2, 'learning_rate': 5e-5, 'max_sequence_length': 768, 'lora_rank': 8, 'lora_alpha': 16, 'lora_dropout': 0.05, 'train_rows': len(train), 'validation_rows': len(validation), 'seed': 20260917, 'versions': versions, 'model_sha256': EXPECTED_MODEL_HASH, 'dataset': dataset, 'loss_scope': 'assistant completion tokens only', 'public_code_executed': False}
+        config = {'steps': args.steps, 'micro_batch_size': 1, 'gradient_accumulation': 2, 'learning_rate': 5e-5, 'max_sequence_length': args.max_length, 'lora_rank': 8, 'lora_alpha': 16, 'lora_dropout': 0.05, 'train_rows': len(train), 'validation_rows': len(validation), 'seed': 20260917, 'versions': versions, 'model_sha256': EXPECTED_MODEL_HASH, 'dataset': dataset, 'loss_scope': 'assistant completion tokens only', 'public_code_executed': False}
+        config['initial_adapter'] = str(args.initial_adapter.resolve()) if args.initial_adapter else None
+        if args.resume:
+            previous_config = json.loads((OUT / 'run-config.json').read_text(encoding='utf-8'))
+            if previous_config['dataset']['splits'] != dataset['splits'] or previous_config['max_sequence_length'] != args.max_length:
+                raise ValueError('Resume must use the original dataset and sequence length')
+            config['initial_adapter'] = previous_config.get('initial_adapter')
         atomic_json(OUT / 'run-config.json', config)
         update(phase='loading_model', gpu=torch.cuda.get_device_name(0), train_rows=len(train), validation_rows=len(validation))
         tokenizer = AutoTokenizer.from_pretrained(str(MODEL), local_files_only=True, trust_remote_code=False)
@@ -117,6 +142,18 @@ def main():
         model.get_input_embeddings().to(dtype=torch.bfloat16)
         model.get_output_embeddings().to(dtype=torch.bfloat16)
         model = get_peft_model(model, LoraConfig(r=8, lora_alpha=16, target_modules=['q_proj', 'v_proj'], lora_dropout=0.05, bias='none', task_type='CAUSAL_LM'))
+        if args.initial_adapter:
+            from peft import set_peft_model_state_dict
+            from safetensors.torch import load_file
+            initial = args.initial_adapter.resolve()
+            receipt = json.loads((initial / 'complete.json').read_text(encoding='utf-8'))
+            if file_hash(initial / 'adapter_model.safetensors') != receipt['adapter_sha256']:
+                raise RuntimeError('Initial adapter integrity check failed')
+            weights = load_file(str(initial / 'adapter_model.safetensors'))
+            if len(weights) != 112:
+                raise RuntimeError('Unexpected initial adapter tensor count')
+            set_peft_model_state_dict(model, weights)
+            update(initial_adapter=str(initial), initial_adapter_sha256=receipt['adapter_sha256'])
         params = [p for p in model.parameters() if p.requires_grad]
         optimizer = torch.optim.AdamW(params, lr=5e-5)
         update(trainable_parameters=sum(p.numel() for p in params), gpu_peak_gib=round(torch.cuda.max_memory_allocated()/1024**3, 3))

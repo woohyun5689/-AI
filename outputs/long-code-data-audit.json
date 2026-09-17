@@ -1,0 +1,23 @@
+{
+  "train": {
+    "counts": {
+      "total": 73524
+    },
+    "topRepositories": [],
+    "examples": []
+  },
+  "validation": {
+    "counts": {
+      "total": 3558
+    },
+    "topRepositories": [],
+    "examples": []
+  },
+  "test": {
+    "counts": {
+      "total": 3878
+    },
+    "topRepositories": [],
+    "examples": []
+  }
+}

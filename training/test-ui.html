@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CodeCheck · 로컬 코드 검토</title><link rel="stylesheet" href="/test-ui.css"><script src="/test-ui.js" defer></script></head>
+<body><main>
+<header><span class="brand">CodeCheck <span class="pill">LOCAL AI LAB</span></span><span id="status" role="status">모델 연결 중…</span></header>
+<section class="intro"><p class="eyebrow">코드 오류 분석 · 수정 대안</p><h1>코드를 읽고,<br>문제와 수정 방법을 찾습니다.</h1><p>Qwen2.5-Coder 7B 기반 모델에 검토 지침을 적용한 시험 화면입니다.<br>검수 전용 추가 학습은 아직 완료되지 않았습니다. 200줄 이상도 입력할 수 있으며 실제 한도는 토큰 수로 판단합니다.</p></section>
+<div class="examples"><span>검토 예제</span><button data-example="long">208줄 할 일 앱</button><button data-example="sum">덧셈 오류</button><button data-example="empty">공백 입력</button></div>
+<div class="workspace"><section class="card"><h2>01 <span>검토할 코드</span></h2>
+<label for="code">원본 코드 · HTML / CSS / JavaScript 등</label><textarea id="code" spellcheck="false" maxlength="100000" placeholder="200줄 이상의 코드도 여기에 붙여 넣으세요."></textarea><p id="line-count" class="note"></p>
+<label for="instruction">기대하는 동작이나 중점 검토 사항 (선택)</label><textarea id="instruction" maxlength="6000">실행 오류, 데이터 유실, 입력 검증을 우선 검토하고 오류 위치와 수정 대안을 설명해 주세요.</textarea>
+<fieldset><legend>검토에 사용할 모델</legend><label class="radio"><input type="radio" name="mode" value="base" checked> 기반 모델 <small>검토 지침 적용</small></label><label class="radio"><input type="radio" name="mode" value="trained">기존 어댑터 비교 <small id="checkpoint">검수 전용 학습 아님</small></label></fieldset>
+<button id="generate" class="primary" disabled>모델 준비 중…</button>
+<p class="note">이 PC에서 처리합니다. 입력 코드와 답변은 실행하거나 저장하지 않습니다.</p></section>
+<section class="card result"><h2>02 <span>오류 원인과 수정 대안</span></h2><div id="meta" aria-live="polite">기반 모델이 선택되어 있습니다.</div><pre id="output" tabindex="0">원본 코드와 기대 동작을 입력하면 오류 위치, 발생 조건, 영향, 수정 대안과 재검증 방법을 요청합니다.</pre><p id="message" role="status"></p><button id="copy" disabled>검토 결과 복사</button><p class="note" id="limits"></p></section></div>
+<footer>소스 정적 검토용 시험 화면입니다. 기존 CodeCheck 서비스와 별도로 실행됩니다.</footer>
+</main></body></html>

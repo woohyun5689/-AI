@@ -1,0 +1,17 @@
+{
+  "model": "checkpoint-0016",
+  "task": "requirements to a complete task manager HTML document",
+  "generated_lines": 208,
+  "output_tokens": 1316,
+  "seconds": 109.06,
+  "limited": false,
+  "closed_html_document": true,
+  "executed": false,
+  "static_findings": [
+    "Filter selector expects absent button value attributes",
+    "Required progress display missing",
+    "Filtering mutates the tasks array",
+    "Search lowercases query but not titles"
+  ],
+  "base_generation_comparison_performed": false
+}

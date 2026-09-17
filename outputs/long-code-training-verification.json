@@ -1,0 +1,14 @@
+{
+  "phase": "completed",
+  "steps": 16,
+  "train_rows": 32,
+  "validation_rows": 5,
+  "changed_adapter_tensors": 112,
+  "adapter_sha256": "7b71bff1656c121f11dfa01dff879c052cfba98123a8d718d447ce5d2fe78a76",
+  "elapsed_seconds": 244.16,
+  "gpu_peak_gib": 9.469,
+  "baseline_validation_loss": 0.18238017409631652,
+  "final_validation_loss": 0.17535610416980638,
+  "all_answers_at_least_200_lines": true,
+  "answers_truncated": false
+}
