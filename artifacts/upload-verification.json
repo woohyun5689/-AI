@@ -1,0 +1,111 @@
+{
+  "repository": "woohyun5689/-AI",
+  "release": "https://github.com/woohyun5689/-AI/releases/tag/codecheck-2026-09-17",
+  "assets": [
+    {
+      "name": "archive-manifest.json",
+      "bytes": 106419,
+      "digest": "sha256:51c0fd42701392816a435c4a5250a4e812955a67cbe3af1ca143bd2ab21aba14"
+    },
+    {
+      "name": "CodeCheck-AI-training-data.zip",
+      "bytes": 40716338,
+      "digest": "sha256:92229b5855964fda6e1e9097a638efe8662b82f7ae759a9387febd91d375e828"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part001",
+      "bytes": 1073741824,
+      "digest": "sha256:6924cd5c067af57325daf43373ebf72cbdadfad77eb1ed4190a062dc4f743d53"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part002",
+      "bytes": 1073741824,
+      "digest": "sha256:25388373029a0dcc6771d3535746d4c886aff763a6ec35abf700e1169402ef64"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part003",
+      "bytes": 1073741824,
+      "digest": "sha256:9f52f8b4141f41aaebeaaecf6940d6db53b2dc4e8331f216c463f6df69f7d9c5"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part004",
+      "bytes": 1073741824,
+      "digest": "sha256:6c2a466e3c8e27fe783bccec01682f28a16ea9f2bc69f53af18edee26519a5b6"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part005",
+      "bytes": 1073741824,
+      "digest": "sha256:e4c1bb560bfd3bf9099b3ad4f3bcd87f80bfbc35d99688e4483aec380964b628"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part006",
+      "bytes": 1073741824,
+      "digest": "sha256:7129e8939adaa06648c659d64620420845799fe8d2b9b0dc0f8f336fb1735dee"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part007",
+      "bytes": 1073741824,
+      "digest": "sha256:bc0163a58eeef4cfc1851a1a86bf8c65afde6fc9c39a5add94a9f6329533101c"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part008",
+      "bytes": 1073741824,
+      "digest": "sha256:68a319d76e66a396557444a5239a51abd61aaeeaabf4646ca3ee2e360378de13"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part009",
+      "bytes": 1073741824,
+      "digest": "sha256:2df4c5b6dbe7766882e1aab6f6fb40445ab25c8182fc2b2f3b1e8ffbeb1db59b"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part010",
+      "bytes": 1073741824,
+      "digest": "sha256:40f5d08cda8fe7e5c7a4fdadb1830056273278219bac9e81253972e30e273197"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part011",
+      "bytes": 1073741824,
+      "digest": "sha256:f98b5bd80d0c4b3f0fc6c275a8157a2c6f797e4151d123e719cc134001787ec5"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part012",
+      "bytes": 1073741824,
+      "digest": "sha256:e7039b1e18fa93571ca915d4fe75beb5bd6f8780080422a01712e65d3bab9a3f"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part013",
+      "bytes": 337016832,
+      "digest": "sha256:9c87cf8210328d05ea61df7cf82ad7067dc469430495f50e7019f94cff2db23b"
+    },
+    {
+      "name": "CodeCheck-QLoRA-pilot.zip",
+      "bytes": 32416981,
+      "digest": "sha256:c34601fdcedc145169570d24d2245d3b9588de1de043de9f5e1b89b999fa2a6c"
+    },
+    {
+      "name": "CodeCheck-source-20260917.zip",
+      "bytes": 883084,
+      "digest": "sha256:43e4b69e2d1c916705df258e666fcb2de6afe7d693032fa5aa94a75df6aef0ff"
+    },
+    {
+      "name": "CodeCheck-Windows-server.zip",
+      "bytes": 420837,
+      "digest": "sha256:d342302f710d419aea9af491fe36ed8c2c6043a821e0a76c1e93a6cdb3965153"
+    },
+    {
+      "name": "Ollama-LICENSE.txt",
+      "bytes": 1058,
+      "digest": "sha256:5934ed2ce0d15154bcdb9c85203210abac0da4314af34081e36df4599f90b226"
+    },
+    {
+      "name": "RESTORE-README.md",
+      "bytes": 3791,
+      "digest": "sha256:c35eeae827ab5c2e07618ba6345f8d99598705e5060890d712d530756529bdd3"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 1944,
+      "digest": "sha256:fade1ae376e29229f8c9fadc6a007f73a98f267754c917c819abcd7fc51b4d96"
+    }
+  ]
+}
