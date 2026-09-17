@@ -1,0 +1,3205 @@
+{
+  "date": "2026-09-17",
+  "repository": "woohyun5689/-AI",
+  "parts": [
+    {
+      "name": "CodeCheck-full-state.tar.part001",
+      "bytes": 1073741824,
+      "sha256": "6924cd5c067af57325daf43373ebf72cbdadfad77eb1ed4190a062dc4f743d53"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part002",
+      "bytes": 1073741824,
+      "sha256": "25388373029a0dcc6771d3535746d4c886aff763a6ec35abf700e1169402ef64"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part003",
+      "bytes": 1073741824,
+      "sha256": "9f52f8b4141f41aaebeaaecf6940d6db53b2dc4e8331f216c463f6df69f7d9c5"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part004",
+      "bytes": 1073741824,
+      "sha256": "6c2a466e3c8e27fe783bccec01682f28a16ea9f2bc69f53af18edee26519a5b6"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part005",
+      "bytes": 1073741824,
+      "sha256": "e4c1bb560bfd3bf9099b3ad4f3bcd87f80bfbc35d99688e4483aec380964b628"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part006",
+      "bytes": 1073741824,
+      "sha256": "7129e8939adaa06648c659d64620420845799fe8d2b9b0dc0f8f336fb1735dee"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part007",
+      "bytes": 1073741824,
+      "sha256": "bc0163a58eeef4cfc1851a1a86bf8c65afde6fc9c39a5add94a9f6329533101c"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part008",
+      "bytes": 1073741824,
+      "sha256": "68a319d76e66a396557444a5239a51abd61aaeeaabf4646ca3ee2e360378de13"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part009",
+      "bytes": 1073741824,
+      "sha256": "2df4c5b6dbe7766882e1aab6f6fb40445ab25c8182fc2b2f3b1e8ffbeb1db59b"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part010",
+      "bytes": 1073741824,
+      "sha256": "40f5d08cda8fe7e5c7a4fdadb1830056273278219bac9e81253972e30e273197"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part011",
+      "bytes": 1073741824,
+      "sha256": "f98b5bd80d0c4b3f0fc6c275a8157a2c6f797e4151d123e719cc134001787ec5"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part012",
+      "bytes": 1073741824,
+      "sha256": "e7039b1e18fa93571ca915d4fe75beb5bd6f8780080422a01712e65d3bab9a3f"
+    },
+    {
+      "name": "CodeCheck-full-state.tar.part013",
+      "bytes": 337016832,
+      "sha256": "9c87cf8210328d05ea61df7cf82ad7067dc469430495f50e7019f94cff2db23b"
+    }
+  ],
+  "files": [
+    {
+      "path": ".dockerignore",
+      "bytes": 100
+    },
+    {
+      "path": ".env.example",
+      "bytes": 454
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 278
+    },
+    {
+      "path": ".local-ai/models/blobs/sha256-1e65450c30670713aa47fe23e8b9662bdf4065e81cc8e3cbfaa98924fcc0d320",
+      "bytes": 1615
+    },
+    {
+      "path": ".local-ai/models/blobs/sha256-60e05f2100071479f596b964f89f510f057ce397ea22f2833a0cfe029bfc2463",
+      "bytes": 4683074048
+    },
+    {
+      "path": ".local-ai/models/blobs/sha256-66b9ea09bd5b7099cbb4fc820f31b575c0366fa439b08245566692c6784e281e",
+      "bytes": 68
+    },
+    {
+      "path": ".local-ai/models/blobs/sha256-832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "bytes": 11343
+    },
+    {
+      "path": ".local-ai/models/blobs/sha256-d9bb33f2786931fea42f50936a2424818aa2f14500638af2f01861eb2c8fb446",
+      "bytes": 487
+    },
+    {
+      "path": ".local-ai/models/manifests/registry.ollama.ai/library/qwen2.5-coder/7b",
+      "bytes": 858
+    },
+    {
+      "path": ".local-ai/models/metadata/sha256-60e05f2100071479f596b964f89f510f057ce397ea22f2833a0cfe029bfc2463.json",
+      "bytes": 4199
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/CPP_HTTPLIB_LICENSE",
+      "bytes": 1097
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/CUDNN_LICENSE.txt",
+      "bytes": 1169
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/CUTLASS_LICENSE.txt",
+      "bytes": 1888
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/DLFCN_WIN32_COPYING",
+      "bytes": 1040
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/DLPACK_LICENSE",
+      "bytes": 11546
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/FMT_LICENSE",
+      "bytes": 1458
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/GO_LICENSE",
+      "bytes": 163952
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/JSON_LICENSE.MIT",
+      "bytes": 1076
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/LLAMA_CPP_LICENSE",
+      "bytes": 1099
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/LLAMA_CPP_VENDORS_LICENSE",
+      "bytes": 7424
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/MLX_C_LICENSE",
+      "bytes": 1088
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/MLX_LICENSE",
+      "bytes": 1087
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/NVTX3_LICENSE.txt",
+      "bytes": 12706
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/PICOJSON_LICENSE",
+      "bytes": 1441
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/XGRAMMAR_LICENSE",
+      "bytes": 11558
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/XGRAMMAR_NOTICE",
+      "bytes": 57
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v12/concrt140.dll",
+      "bytes": 311688
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v12/cublas64_12.dll",
+      "bytes": 113720712
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v12/cublasLt64_12.dll",
+      "bytes": 692449672
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v12/cudart64_12.dll",
+      "bytes": 582024
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v12/ggml-cuda.dll",
+      "bytes": 349727624
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v12/msvcp140.dll",
+      "bytes": 545160
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v12/msvcp140_1.dll",
+      "bytes": 23432
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v12/msvcp140_2.dll",
+      "bytes": 267656
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v12/msvcp140_atomic_wait.dll",
+      "bytes": 37768
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v12/msvcp140_codecvt_ids.dll",
+      "bytes": 19336
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v12/vccorlib140.dll",
+      "bytes": 339848
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v12/vcruntime140.dll",
+      "bytes": 112008
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v12/vcruntime140_1.dll",
+      "bytes": 37256
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v12/vcruntime140_threads.dll",
+      "bytes": 25992
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v13/concrt140.dll",
+      "bytes": 311688
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v13/cublas64_13.dll",
+      "bytes": 50285960
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v13/cublasLt64_13.dll",
+      "bytes": 477894536
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v13/ggml-cuda.dll",
+      "bytes": 132392840
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v13/msvcp140.dll",
+      "bytes": 545160
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v13/msvcp140_1.dll",
+      "bytes": 23432
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v13/msvcp140_2.dll",
+      "bytes": 267656
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v13/msvcp140_atomic_wait.dll",
+      "bytes": 37768
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v13/msvcp140_codecvt_ids.dll",
+      "bytes": 19336
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v13/vccorlib140.dll",
+      "bytes": 339848
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v13/vcruntime140.dll",
+      "bytes": 112008
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v13/vcruntime140_1.dll",
+      "bytes": 37256
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/cuda_v13/vcruntime140_threads.dll",
+      "bytes": 25992
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml-base.dll",
+      "bytes": 841608
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml-cpu-alderlake.dll",
+      "bytes": 1553288
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml-cpu-cannonlake.dll",
+      "bytes": 1813896
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml-cpu-cascadelake.dll",
+      "bytes": 1795976
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml-cpu-cooperlake.dll",
+      "bytes": 1799560
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml-cpu-haswell.dll",
+      "bytes": 1561480
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml-cpu-icelake.dll",
+      "bytes": 1803144
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml-cpu-ivybridge.dll",
+      "bytes": 1458056
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml-cpu-piledriver.dll",
+      "bytes": 1460616
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml-cpu-sandybridge.dll",
+      "bytes": 1438600
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml-cpu-sapphirerapids.dll",
+      "bytes": 2100616
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml-cpu-skylakex.dll",
+      "bytes": 1806728
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml-cpu-sse42.dll",
+      "bytes": 1252744
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml-cpu-x64.dll",
+      "bytes": 1240456
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml-cpu-zen4.dll",
+      "bytes": 1806728
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/ggml.dll",
+      "bytes": 52104
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/libc++.dll",
+      "bytes": 1767816
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/libllama-common.dll",
+      "bytes": 4133768
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/libllama-quantize-impl.dll",
+      "bytes": 83848
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/libllama-server-impl.dll",
+      "bytes": 2492808
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/libllama.dll",
+      "bytes": 3454856
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/libmtmd.dll",
+      "bytes": 1564040
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/libomp.dll",
+      "bytes": 965000
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/libunwind.dll",
+      "bytes": 107912
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/libwinpthread-1.dll",
+      "bytes": 390024
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/llama-quantize.exe",
+      "bytes": 22920
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/llama-server.exe",
+      "bytes": 22920
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/vulkan/concrt140.dll",
+      "bytes": 311688
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/vulkan/ggml-vulkan.dll",
+      "bytes": 55639944
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/vulkan/msvcp140.dll",
+      "bytes": 545160
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/vulkan/msvcp140_1.dll",
+      "bytes": 23432
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/vulkan/msvcp140_2.dll",
+      "bytes": 267656
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/vulkan/msvcp140_atomic_wait.dll",
+      "bytes": 37768
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/vulkan/msvcp140_codecvt_ids.dll",
+      "bytes": 19336
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/vulkan/vccorlib140.dll",
+      "bytes": 339848
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/vulkan/vcruntime140.dll",
+      "bytes": 112008
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/vulkan/vcruntime140_1.dll",
+      "bytes": 37256
+    },
+    {
+      "path": ".local-ai/runtime/lib/ollama/vulkan/vcruntime140_threads.dll",
+      "bytes": 25992
+    },
+    {
+      "path": ".local-ai/runtime/ollama.exe",
+      "bytes": 26227592
+    },
+    {
+      "path": ".local-ai/runtime/version.txt",
+      "bytes": 8
+    },
+    {
+      "path": ".prettierrc.json",
+      "bytes": 67
+    },
+    {
+      "path": "README.md",
+      "bytes": 24363
+    },
+    {
+      "path": "artifacts/Qwen-LICENSE",
+      "bytes": 11343
+    },
+    {
+      "path": "artifacts/README.md",
+      "bytes": 3139
+    },
+    {
+      "path": "artifacts/training-model-source.json",
+      "bytes": 1847
+    },
+    {
+      "path": "deploy/windows/CHECK.cmd",
+      "bytes": 124
+    },
+    {
+      "path": "deploy/windows/INSTALL-AI.cmd",
+      "bytes": 287
+    },
+    {
+      "path": "deploy/windows/INSTALL.cmd",
+      "bytes": 923
+    },
+    {
+      "path": "deploy/windows/README.md",
+      "bytes": 15338
+    },
+    {
+      "path": "deploy/windows/START-AI.cmd",
+      "bytes": 72
+    },
+    {
+      "path": "deploy/windows/START.cmd",
+      "bytes": 212
+    },
+    {
+      "path": "deploy/windows/ai-runtime.mjs",
+      "bytes": 2311
+    },
+    {
+      "path": "deploy/windows/doctor.mjs",
+      "bytes": 4094
+    },
+    {
+      "path": "deploy/windows/iis/web.config",
+      "bytes": 497
+    },
+    {
+      "path": "deploy/windows/initialize.mjs",
+      "bytes": 552
+    },
+    {
+      "path": "deploy/windows/install-ai.mjs",
+      "bytes": 3124
+    },
+    {
+      "path": "deploy/windows/make-task.mjs",
+      "bytes": 2166
+    },
+    {
+      "path": "deploy/windows/server.env.example",
+      "bytes": 467
+    },
+    {
+      "path": "deploy/windows/start-ai.mjs",
+      "bytes": 514
+    },
+    {
+      "path": "deploy/windows/start.mjs",
+      "bytes": 1830
+    },
+    {
+      "path": "deploy/windows/user-code-example/app.js",
+      "bytes": 186
+    },
+    {
+      "path": "deploy/windows/user-code-example/index.html",
+      "bytes": 355
+    },
+    {
+      "path": "deploy/windows/user-code-example/plan.json",
+      "bytes": 817
+    },
+    {
+      "path": "deploy/windows/user-code-example/requirements.txt",
+      "bytes": 60
+    },
+    {
+      "path": "deploy/windows/user-code-example/style.css",
+      "bytes": 288
+    },
+    {
+      "path": "eslint.config.js",
+      "bytes": 385
+    },
+    {
+      "path": "index.html",
+      "bytes": 337
+    },
+    {
+      "path": "outputs/AI-1차학습-결과.md",
+      "bytes": 4574
+    },
+    {
+      "path": "outputs/AI-학습자료-수집결과.md",
+      "bytes": 6374
+    },
+    {
+      "path": "outputs/CodeCheck-수정후.png",
+      "bytes": 117258
+    },
+    {
+      "path": "outputs/CodeCheck-실패근거.png",
+      "bytes": 170036
+    },
+    {
+      "path": "outputs/Windows-release-smoke.json",
+      "bytes": 507
+    },
+    {
+      "path": "outputs/Windows-배포-검증.md",
+      "bytes": 6590
+    },
+    {
+      "path": "outputs/Windows-서버-설치안내.md",
+      "bytes": 15338
+    },
+    {
+      "path": "outputs/evidence/memo-after-TEST-001-after.png",
+      "bytes": 9926
+    },
+    {
+      "path": "outputs/evidence/memo-after-TEST-001-before.png",
+      "bytes": 9344
+    },
+    {
+      "path": "outputs/evidence/memo-after-TEST-002-after.png",
+      "bytes": 9926
+    },
+    {
+      "path": "outputs/evidence/memo-after-TEST-002-before.png",
+      "bytes": 9344
+    },
+    {
+      "path": "outputs/evidence/memo-after-TEST-002-step-5.png",
+      "bytes": 9926
+    },
+    {
+      "path": "outputs/evidence/memo-after-TEST-003-after.png",
+      "bytes": 9344
+    },
+    {
+      "path": "outputs/evidence/memo-after-TEST-003-before.png",
+      "bytes": 9344
+    },
+    {
+      "path": "outputs/evidence/memo-before-TEST-001-after.png",
+      "bytes": 9926
+    },
+    {
+      "path": "outputs/evidence/memo-before-TEST-001-before.png",
+      "bytes": 9344
+    },
+    {
+      "path": "outputs/evidence/memo-before-TEST-002-after.png",
+      "bytes": 9344
+    },
+    {
+      "path": "outputs/evidence/memo-before-TEST-002-before.png",
+      "bytes": 9344
+    },
+    {
+      "path": "outputs/evidence/memo-before-TEST-002-step-5.png",
+      "bytes": 9926
+    },
+    {
+      "path": "outputs/evidence/memo-before-TEST-003-after.png",
+      "bytes": 9344
+    },
+    {
+      "path": "outputs/evidence/memo-before-TEST-003-before.png",
+      "bytes": 9344
+    },
+    {
+      "path": "outputs/memo-after.json",
+      "bytes": 15954
+    },
+    {
+      "path": "outputs/memo-after.md",
+      "bytes": 3694
+    },
+    {
+      "path": "outputs/memo-before.json",
+      "bytes": 15979
+    },
+    {
+      "path": "outputs/memo-before.md",
+      "bytes": 3676
+    },
+    {
+      "path": "outputs/memo-comparison.json",
+      "bytes": 502
+    },
+    {
+      "path": "outputs/검증-보고서.md",
+      "bytes": 7384
+    },
+    {
+      "path": "outputs/사용자코드-검수.png",
+      "bytes": 140246
+    },
+    {
+      "path": "outputs/사용자코드-검증.json",
+      "bytes": 374
+    },
+    {
+      "path": "outputs/사용자코드-테스트예제/app.js",
+      "bytes": 186
+    },
+    {
+      "path": "outputs/사용자코드-테스트예제/index.html",
+      "bytes": 355
+    },
+    {
+      "path": "outputs/사용자코드-테스트예제/plan.json",
+      "bytes": 817
+    },
+    {
+      "path": "outputs/사용자코드-테스트예제/requirements.txt",
+      "bytes": 60
+    },
+    {
+      "path": "outputs/사용자코드-테스트예제/style.css",
+      "bytes": 288
+    },
+    {
+      "path": "outputs/서비스AI-사용안내.md",
+      "bytes": 2937
+    },
+    {
+      "path": "outputs/서비스AI-실제검증.json",
+      "bytes": 3353
+    },
+    {
+      "path": "outputs/서비스AI-웹검수.png",
+      "bytes": 159697
+    },
+    {
+      "path": "outputs/서비스AI-웹검증.json",
+      "bytes": 2961
+    },
+    {
+      "path": "outputs/서비스AI-추가검증.json",
+      "bytes": 4538
+    },
+    {
+      "path": "outputs/실행-안내.md",
+      "bytes": 20492
+    },
+    {
+      "path": "outputs/자체AI-도입안.md",
+      "bytes": 3668
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 184074
+    },
+    {
+      "path": "package.json",
+      "bytes": 1640
+    },
+    {
+      "path": "playwright.config.ts",
+      "bytes": 652
+    },
+    {
+      "path": "runner/Dockerfile",
+      "bytes": 384
+    },
+    {
+      "path": "runner/engine.ts",
+      "bytes": 12189
+    },
+    {
+      "path": "runner/worker.ts",
+      "bytes": 1172
+    },
+    {
+      "path": "samples/index.ts",
+      "bytes": 8477
+    },
+    {
+      "path": "scripts/build-training-seeds.mjs",
+      "bytes": 3924
+    },
+    {
+      "path": "scripts/collect-training-data.mjs",
+      "bytes": 11153
+    },
+    {
+      "path": "scripts/npm.ps1",
+      "bytes": 583
+    },
+    {
+      "path": "scripts/package-windows.mjs",
+      "bytes": 3001
+    },
+    {
+      "path": "scripts/restore-archive.py",
+      "bytes": 2813
+    },
+    {
+      "path": "scripts/setup-runner.ts",
+      "bytes": 1212
+    },
+    {
+      "path": "scripts/verify-training-data.mjs",
+      "bytes": 3278
+    },
+    {
+      "path": "server/adapters.ts",
+      "bytes": 5095
+    },
+    {
+      "path": "server/ai.ts",
+      "bytes": 7173
+    },
+    {
+      "path": "server/app.ts",
+      "bytes": 18649
+    },
+    {
+      "path": "server/config.ts",
+      "bytes": 2005
+    },
+    {
+      "path": "server/index.ts",
+      "bytes": 1568
+    },
+    {
+      "path": "server/jobs.ts",
+      "bytes": 9026
+    },
+    {
+      "path": "server/local-ai.ts",
+      "bytes": 15427
+    },
+    {
+      "path": "server/report.ts",
+      "bytes": 2683
+    },
+    {
+      "path": "server/storage.ts",
+      "bytes": 4998
+    },
+    {
+      "path": "server/validation.ts",
+      "bytes": 6571
+    },
+    {
+      "path": "shared/origin.ts",
+      "bytes": 384
+    },
+    {
+      "path": "shared/schema.ts",
+      "bytes": 7343
+    },
+    {
+      "path": "tests/ai.test.ts",
+      "bytes": 4310
+    },
+    {
+      "path": "tests/api.test.ts",
+      "bytes": 12930
+    },
+    {
+      "path": "tests/custom-code.test.ts",
+      "bytes": 8357
+    },
+    {
+      "path": "tests/e2e/flow.spec.ts",
+      "bytes": 7447
+    },
+    {
+      "path": "tests/engine.test.ts",
+      "bytes": 4818
+    },
+    {
+      "path": "tests/lifecycle.test.ts",
+      "bytes": 4280
+    },
+    {
+      "path": "tests/local-ai.test.ts",
+      "bytes": 7438
+    },
+    {
+      "path": "tests/origin.test.ts",
+      "bytes": 880
+    },
+    {
+      "path": "tests/validation.test.ts",
+      "bytes": 5950
+    },
+    {
+      "path": "training/CHECK-TRAINING.cmd",
+      "bytes": 66
+    },
+    {
+      "path": "training/README.md",
+      "bytes": 5474
+    },
+    {
+      "path": "training/RESUME-TRAINING.cmd",
+      "bytes": 202
+    },
+    {
+      "path": "training/STOP-TRAINING.cmd",
+      "bytes": 236
+    },
+    {
+      "path": "training/prepare_pilot.py",
+      "bytes": 5668
+    },
+    {
+      "path": "training/train_pilot.py",
+      "bytes": 12024
+    },
+    {
+      "path": "tsconfig.json",
+      "bytes": 438
+    },
+    {
+      "path": "tsconfig.server.json",
+      "bytes": 276
+    },
+    {
+      "path": "vite.config.ts",
+      "bytes": 261
+    },
+    {
+      "path": "vitest.config.ts",
+      "bytes": 305
+    },
+    {
+      "path": "web/App.tsx",
+      "bytes": 61526
+    },
+    {
+      "path": "web/api.ts",
+      "bytes": 510
+    },
+    {
+      "path": "web/main.tsx",
+      "bytes": 233
+    },
+    {
+      "path": "web/style.css",
+      "bytes": 31586
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/README.md",
+      "bytes": 6374
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/evaluation/humanevalpack-js.parquet",
+      "bytes": 194044
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/evaluation/humanevalpack-js.parquet.receipt.json",
+      "bytes": 296
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/licenses/CommitPackFT-DATASET-CARD.md",
+      "bytes": 17288
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/licenses/CommitPackFT-DATASET-CARD.md.receipt.json",
+      "bytes": 275
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/licenses/HumanEvalPack-DATASET-CARD.md",
+      "bytes": 12521
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/licenses/HumanEvalPack-DATASET-CARD.md.receipt.json",
+      "bytes": 277
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/licenses/OctoPack-LICENSE",
+      "bytes": 1068
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/licenses/OctoPack-LICENSE.receipt.json",
+      "bytes": 258
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/manifest.json",
+      "bytes": 52801
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/prepared/candidates.jsonl",
+      "bytes": 217240116
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/prepared/test.jsonl",
+      "bytes": 9931362
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/prepared/train.jsonl",
+      "bytes": 202603564
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/prepared/validation.jsonl",
+      "bytes": 9524896
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/raw/commitpackft/css.jsonl",
+      "bytes": 9580558
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/raw/commitpackft/css.jsonl.receipt.json",
+      "bytes": 276
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/raw/commitpackft/html.jsonl",
+      "bytes": 49576827
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/raw/commitpackft/html.jsonl.receipt.json",
+      "bytes": 279
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/raw/commitpackft/javascript.jsonl",
+      "bytes": 128001180
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/raw/commitpackft/javascript.jsonl.receipt.json",
+      "bytes": 292
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/raw/commitpackft/jsx.jsonl",
+      "bytes": 5624676
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/raw/commitpackft/jsx.jsonl.receipt.json",
+      "bytes": 276
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/raw/commitpackft/scss.jsonl",
+      "bytes": 13519978
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/raw/commitpackft/scss.jsonl.receipt.json",
+      "bytes": 279
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/raw/commitpackft/typescript.jsonl",
+      "bytes": 14620423
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/raw/commitpackft/typescript.jsonl.receipt.json",
+      "bytes": 291
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/LICENSE",
+      "bytes": 11601
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/LICENSE.receipt.json",
+      "bytes": 258
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/NOTICE",
+      "bytes": 254
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/NOTICE.receipt.json",
+      "bytes": 254
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/README.md",
+      "bytes": 11280
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/README.md.receipt.json",
+      "bytes": 262
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-bounding-box.spec.ts",
+      "bytes": 5972
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-bounding-box.spec.ts.receipt.json",
+      "bytes": 333
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-click.spec.ts",
+      "bytes": 4713
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-click.spec.ts.receipt.json",
+      "bytes": 319
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-content-frame.spec.ts",
+      "bytes": 2459
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-content-frame.spec.ts.receipt.json",
+      "bytes": 335
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-convenience.spec.ts",
+      "bytes": 10015
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-convenience.spec.ts.receipt.json",
+      "bytes": 332
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-eval-on-selector.spec.ts",
+      "bytes": 3197
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-eval-on-selector.spec.ts.receipt.json",
+      "bytes": 341
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-misc.spec.ts",
+      "bytes": 3942
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-misc.spec.ts.receipt.json",
+      "bytes": 317
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-owner-frame.spec.ts",
+      "bytes": 3773
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-owner-frame.spec.ts.receipt.json",
+      "bytes": 331
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-press.spec.ts",
+      "bytes": 2323
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-press.spec.ts.receipt.json",
+      "bytes": 319
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-query-selector.spec.ts",
+      "bytes": 4028
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-query-selector.spec.ts.receipt.json",
+      "bytes": 337
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-screenshot.spec.ts",
+      "bytes": 12239
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-screenshot.spec.ts.receipt.json",
+      "bytes": 330
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-scroll-into-view.spec.ts",
+      "bytes": 4907
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-scroll-into-view.spec.ts.receipt.json",
+      "bytes": 341
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-select-text.spec.ts",
+      "bytes": 2647
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-select-text.spec.ts.receipt.json",
+      "bytes": 331
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-type.spec.ts",
+      "bytes": 2352
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-type.spec.ts.receipt.json",
+      "bytes": 317
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-wait-for-element-state.spec.ts",
+      "bytes": 5542
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/elementhandle-wait-for-element-state.spec.ts.receipt.json",
+      "bytes": 353
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/eval-on-selector-all.spec.ts",
+      "bytes": 4093
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/eval-on-selector-all.spec.ts.receipt.json",
+      "bytes": 321
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/eval-on-selector.spec.ts",
+      "bytes": 10706
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/eval-on-selector.spec.ts.receipt.json",
+      "bytes": 314
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-boolean.spec.ts",
+      "bytes": 26764
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-boolean.spec.ts.receipt.json",
+      "bytes": 310
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-builtins.spec.ts",
+      "bytes": 27962
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-builtins.spec.ts.receipt.json",
+      "bytes": 312
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-matcher-result.spec.ts",
+      "bytes": 10097
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-matcher-result.spec.ts.receipt.json",
+      "bytes": 324
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-misc.spec.ts",
+      "bytes": 27709
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-misc.spec.ts.receipt.json",
+      "bytes": 304
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-timeout.spec.ts",
+      "bytes": 8613
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-timeout.spec.ts.receipt.json",
+      "bytes": 309
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-to-have-accessible.spec.ts",
+      "bytes": 8703
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-to-have-accessible.spec.ts.receipt.json",
+      "bytes": 331
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-to-have-text.spec.ts",
+      "bytes": 12857
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-to-have-text.spec.ts.receipt.json",
+      "bytes": 320
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-to-have-value.spec.ts",
+      "bytes": 4981
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-to-have-value.spec.ts.receipt.json",
+      "bytes": 321
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-with-snapshot.spec.ts",
+      "bytes": 6541
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/expect-with-snapshot.spec.ts.receipt.json",
+      "bytes": 321
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/frame-evaluate.spec.ts",
+      "bytes": 7556
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/frame-evaluate.spec.ts.receipt.json",
+      "bytes": 309
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/frame-frame-element.spec.ts",
+      "bytes": 3714
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/frame-frame-element.spec.ts.receipt.json",
+      "bytes": 319
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/frame-goto.spec.ts",
+      "bytes": 3596
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/frame-goto.spec.ts.receipt.json",
+      "bytes": 301
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/frame-hierarchy.spec.ts",
+      "bytes": 8630
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/frame-hierarchy.spec.ts.receipt.json",
+      "bytes": 311
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/interception.spec.ts",
+      "bytes": 17896
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/interception.spec.ts.receipt.json",
+      "bytes": 306
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/jshandle-as-element.spec.ts",
+      "bytes": 1788
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/jshandle-as-element.spec.ts.receipt.json",
+      "bytes": 319
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/jshandle-evaluate.spec.ts",
+      "bytes": 1207
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/jshandle-evaluate.spec.ts.receipt.json",
+      "bytes": 315
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/jshandle-json-value.spec.ts",
+      "bytes": 1390
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/jshandle-json-value.spec.ts.receipt.json",
+      "bytes": 319
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/jshandle-properties.spec.ts",
+      "bytes": 3723
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/jshandle-properties.spec.ts.receipt.json",
+      "bytes": 319
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/jshandle-to-string.spec.ts",
+      "bytes": 4277
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/jshandle-to-string.spec.ts.receipt.json",
+      "bytes": 317
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-any-frame.spec.ts",
+      "bytes": 29666
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-any-frame.spec.ts.receipt.json",
+      "bytes": 316
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-click.spec.ts",
+      "bytes": 2683
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-click.spec.ts.receipt.json",
+      "bytes": 307
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-convenience.spec.ts",
+      "bytes": 10310
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-convenience.spec.ts.receipt.json",
+      "bytes": 320
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-element-handle.spec.ts",
+      "bytes": 2860
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-element-handle.spec.ts.receipt.json",
+      "bytes": 325
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-evaluate.spec.ts",
+      "bytes": 2705
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-evaluate.spec.ts.receipt.json",
+      "bytes": 313
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-frame.spec.ts",
+      "bytes": 12512
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-frame.spec.ts.receipt.json",
+      "bytes": 308
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-highlight.spec.ts",
+      "bytes": 1288
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-highlight.spec.ts.receipt.json",
+      "bytes": 315
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-is-visible.spec.ts",
+      "bytes": 4071
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-is-visible.spec.ts.receipt.json",
+      "bytes": 317
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-list.spec.ts",
+      "bytes": 934
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-list.spec.ts.receipt.json",
+      "bytes": 304
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-misc-1.spec.ts",
+      "bytes": 5657
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-misc-1.spec.ts.receipt.json",
+      "bytes": 309
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-misc-2.spec.ts",
+      "bytes": 9833
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-misc-2.spec.ts.receipt.json",
+      "bytes": 309
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-query.spec.ts",
+      "bytes": 16771
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-query.spec.ts.receipt.json",
+      "bytes": 308
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-wait-for-function.spec.ts",
+      "bytes": 4230
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/locator-wait-for-function.spec.ts.receipt.json",
+      "bytes": 331
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/matchers.misc.spec.ts",
+      "bytes": 2281
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/matchers.misc.spec.ts.receipt.json",
+      "bytes": 307
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/network-post-data.spec.ts",
+      "bytes": 4312
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/network-post-data.spec.ts.receipt.json",
+      "bytes": 315
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-add-init-script-callback.spec.ts",
+      "bytes": 5708
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-add-init-script-callback.spec.ts.receipt.json",
+      "bytes": 339
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-add-init-script.spec.ts",
+      "bytes": 5160
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-add-init-script.spec.ts.receipt.json",
+      "bytes": 321
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-add-locator-handler.spec.ts",
+      "bytes": 12829
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-add-locator-handler.spec.ts.receipt.json",
+      "bytes": 330
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-add-script-tag.spec.ts",
+      "bytes": 4647
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-add-script-tag.spec.ts.receipt.json",
+      "bytes": 319
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-add-style-tag.spec.ts",
+      "bytes": 3577
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-add-style-tag.spec.ts.receipt.json",
+      "bytes": 317
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-aria-snapshot-ai.spec.ts",
+      "bytes": 34609
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-aria-snapshot-ai.spec.ts.receipt.json",
+      "bytes": 324
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-aria-snapshot-json.spec.ts",
+      "bytes": 5515
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-aria-snapshot-json.spec.ts.receipt.json",
+      "bytes": 327
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-aria-snapshot.spec.ts",
+      "bytes": 20754
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-aria-snapshot.spec.ts.receipt.json",
+      "bytes": 318
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-autowaiting-basic.spec.ts",
+      "bytes": 6620
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-autowaiting-basic.spec.ts.receipt.json",
+      "bytes": 325
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-autowaiting-no-hang.spec.ts",
+      "bytes": 5631
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-autowaiting-no-hang.spec.ts.receipt.json",
+      "bytes": 329
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-basic.spec.ts",
+      "bytes": 7006
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-basic.spec.ts.receipt.json",
+      "bytes": 301
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-cache-storage.spec.ts",
+      "bytes": 1492
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-cache-storage.spec.ts.receipt.json",
+      "bytes": 317
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-check.spec.ts",
+      "bytes": 6662
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-check.spec.ts.receipt.json",
+      "bytes": 301
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click-during-navigation.spec.ts",
+      "bytes": 1112
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click-during-navigation.spec.ts.receipt.json",
+      "bytes": 337
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click-react.spec.ts",
+      "bytes": 2282
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click-react.spec.ts.receipt.json",
+      "bytes": 313
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click-scroll.spec.ts",
+      "bytes": 8326
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click-scroll.spec.ts.receipt.json",
+      "bytes": 315
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click-timeout-1.spec.ts",
+      "bytes": 1856
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click-timeout-1.spec.ts.receipt.json",
+      "bytes": 321
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click-timeout-2.spec.ts",
+      "bytes": 1881
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click-timeout-2.spec.ts.receipt.json",
+      "bytes": 321
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click-timeout-3.spec.ts",
+      "bytes": 4338
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click-timeout-3.spec.ts.receipt.json",
+      "bytes": 321
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click-timeout-4.spec.ts",
+      "bytes": 3739
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click-timeout-4.spec.ts.receipt.json",
+      "bytes": 321
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click.spec.ts",
+      "bytes": 56010
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-click.spec.ts.receipt.json",
+      "bytes": 302
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-dialog.spec.ts",
+      "bytes": 5036
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-dialog.spec.ts.receipt.json",
+      "bytes": 303
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-dispatchevent.spec.ts",
+      "bytes": 10491
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-dispatchevent.spec.ts.receipt.json",
+      "bytes": 318
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-drag.spec.ts",
+      "bytes": 19902
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-drag.spec.ts.receipt.json",
+      "bytes": 300
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-drop.spec.ts",
+      "bytes": 4543
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-drop.spec.ts.receipt.json",
+      "bytes": 299
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-emulate-media.spec.ts",
+      "bytes": 9273
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-emulate-media.spec.ts.receipt.json",
+      "bytes": 317
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-evaluate-callback.spec.ts",
+      "bytes": 9474
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-evaluate-callback.spec.ts.receipt.json",
+      "bytes": 325
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-evaluate-handle.spec.ts",
+      "bytes": 3693
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-evaluate-handle.spec.ts.receipt.json",
+      "bytes": 321
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-evaluate-no-stall.spec.ts",
+      "bytes": 2056
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-evaluate-no-stall.spec.ts.receipt.json",
+      "bytes": 325
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-evaluate-serialization.spec.ts",
+      "bytes": 3208
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-evaluate-serialization.spec.ts.receipt.json",
+      "bytes": 335
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-evaluate-world.spec.ts",
+      "bytes": 7093
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-evaluate-world.spec.ts.receipt.json",
+      "bytes": 319
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-evaluate.spec.ts",
+      "bytes": 32793
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-evaluate.spec.ts.receipt.json",
+      "bytes": 308
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-event-console.spec.ts",
+      "bytes": 13666
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-event-console.spec.ts.receipt.json",
+      "bytes": 318
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-event-load.spec.ts",
+      "bytes": 2715
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-event-load.spec.ts.receipt.json",
+      "bytes": 311
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-event-network.spec.ts",
+      "bytes": 6027
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-event-network.spec.ts.receipt.json",
+      "bytes": 317
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-event-pageerror.spec.ts",
+      "bytes": 7490
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-event-pageerror.spec.ts.receipt.json",
+      "bytes": 321
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-event-popup.spec.ts",
+      "bytes": 5970
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-event-popup.spec.ts.receipt.json",
+      "bytes": 313
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-event-request.spec.ts",
+      "bytes": 15965
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-event-request.spec.ts.receipt.json",
+      "bytes": 318
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-expose-function.spec.ts",
+      "bytes": 8360
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-expose-function.spec.ts.receipt.json",
+      "bytes": 321
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-filechooser.spec.ts",
+      "bytes": 13400
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-filechooser.spec.ts.receipt.json",
+      "bytes": 314
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-fill.spec.ts",
+      "bytes": 17831
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-fill.spec.ts.receipt.json",
+      "bytes": 300
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-focus.spec.ts",
+      "bytes": 10021
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-focus.spec.ts.receipt.json",
+      "bytes": 302
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-goto.spec.ts",
+      "bytes": 35894
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-goto.spec.ts.receipt.json",
+      "bytes": 300
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-history.spec.ts",
+      "bytes": 11575
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-history.spec.ts.receipt.json",
+      "bytes": 306
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-keyboard.spec.ts",
+      "bytes": 32292
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-keyboard.spec.ts.receipt.json",
+      "bytes": 308
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-leaks.spec.ts",
+      "bytes": 6005
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-leaks.spec.ts.receipt.json",
+      "bytes": 301
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-listeners.spec.ts",
+      "bytes": 2405
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-listeners.spec.ts.receipt.json",
+      "bytes": 309
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-localstorage.spec.ts",
+      "bytes": 4394
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-localstorage.spec.ts.receipt.json",
+      "bytes": 315
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-mouse.spec.ts",
+      "bytes": 14606
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-mouse.spec.ts.receipt.json",
+      "bytes": 302
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-navigation.spec.ts",
+      "bytes": 2871
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-navigation.spec.ts.receipt.json",
+      "bytes": 311
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-network-idle.spec.ts",
+      "bytes": 9474
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-network-idle.spec.ts.receipt.json",
+      "bytes": 315
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-network-request.spec.ts",
+      "bytes": 23416
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-network-request.spec.ts.receipt.json",
+      "bytes": 322
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-network-response.spec.ts",
+      "bytes": 20791
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-network-response.spec.ts.receipt.json",
+      "bytes": 324
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-network-sizes.spec.ts",
+      "bytes": 8337
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-network-sizes.spec.ts.receipt.json",
+      "bytes": 317
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-request-continue.spec.ts",
+      "bytes": 37910
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-request-continue.spec.ts.receipt.json",
+      "bytes": 324
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-request-fallback.spec.ts",
+      "bytes": 9280
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-request-fallback.spec.ts.receipt.json",
+      "bytes": 323
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-request-fulfill.spec.ts",
+      "bytes": 20372
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-request-fulfill.spec.ts.receipt.json",
+      "bytes": 322
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-request-gc.spec.ts",
+      "bytes": 2043
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-request-gc.spec.ts.receipt.json",
+      "bytes": 311
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-request-intercept.spec.ts",
+      "bytes": 14531
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-request-intercept.spec.ts.receipt.json",
+      "bytes": 326
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-route.spec.ts",
+      "bytes": 42080
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-route.spec.ts.receipt.json",
+      "bytes": 302
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-screenshot.spec.ts",
+      "bytes": 41166
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-screenshot.spec.ts.receipt.json",
+      "bytes": 312
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-select-option.spec.ts",
+      "bytes": 18474
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-select-option.spec.ts.receipt.json",
+      "bytes": 318
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-set-content.spec.ts",
+      "bytes": 6721
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-set-content.spec.ts.receipt.json",
+      "bytes": 313
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-set-extra-http-headers.spec.ts",
+      "bytes": 2735
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-set-extra-http-headers.spec.ts.receipt.json",
+      "bytes": 335
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-set-input-files.spec.ts",
+      "bytes": 18720
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-set-input-files.spec.ts.receipt.json",
+      "bytes": 322
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-strict.spec.ts",
+      "bytes": 5098
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-strict.spec.ts.receipt.json",
+      "bytes": 303
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-transition.spec.ts",
+      "bytes": 1769
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-transition.spec.ts.receipt.json",
+      "bytes": 311
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-function.spec.ts",
+      "bytes": 9802
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-function.spec.ts.receipt.json",
+      "bytes": 325
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-load-state.spec.ts",
+      "bytes": 8441
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-load-state.spec.ts.receipt.json",
+      "bytes": 329
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-navigation.spec.ts",
+      "bytes": 10227
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-navigation.spec.ts.receipt.json",
+      "bytes": 330
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-request.spec.ts",
+      "bytes": 3953
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-request.spec.ts.receipt.json",
+      "bytes": 323
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-response.spec.ts",
+      "bytes": 4403
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-response.spec.ts.receipt.json",
+      "bytes": 325
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-selector-1.spec.ts",
+      "bytes": 10012
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-selector-1.spec.ts.receipt.json",
+      "bytes": 330
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-selector-2.spec.ts",
+      "bytes": 15756
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-selector-2.spec.ts.receipt.json",
+      "bytes": 330
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-url.spec.ts",
+      "bytes": 5421
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/page-wait-for-url.spec.ts.receipt.json",
+      "bytes": 315
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/queryselector.spec.ts",
+      "bytes": 4952
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/queryselector.spec.ts.receipt.json",
+      "bytes": 307
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/retarget.spec.ts",
+      "bytes": 18587
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/retarget.spec.ts.receipt.json",
+      "bytes": 298
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/selectors-css.spec.ts",
+      "bytes": 28545
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/selectors-css.spec.ts.receipt.json",
+      "bytes": 308
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/selectors-frame.spec.ts",
+      "bytes": 16819
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/selectors-frame.spec.ts.receipt.json",
+      "bytes": 312
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/selectors-get-by.spec.ts",
+      "bytes": 19104
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/selectors-get-by.spec.ts.receipt.json",
+      "bytes": 314
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/selectors-misc.spec.ts",
+      "bytes": 22298
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/selectors-misc.spec.ts.receipt.json",
+      "bytes": 310
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/selectors-register.spec.ts",
+      "bytes": 5773
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/selectors-register.spec.ts.receipt.json",
+      "bytes": 317
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/selectors-role.spec.ts",
+      "bytes": 23975
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/selectors-role.spec.ts.receipt.json",
+      "bytes": 310
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/selectors-text.spec.ts",
+      "bytes": 26048
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/selectors-text.spec.ts.receipt.json",
+      "bytes": 310
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/to-match-aria-snapshot.spec.ts",
+      "bytes": 26161
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/to-match-aria-snapshot.spec.ts.receipt.json",
+      "bytes": 326
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/wheel.spec.ts",
+      "bytes": 6420
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/wheel.spec.ts.receipt.json",
+      "bytes": 291
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/workers.spec.ts",
+      "bytes": 19533
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/reference/playwright/tests/page/workers.spec.ts.receipt.json",
+      "bytes": 296
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/scripts/build-training-seeds.mjs",
+      "bytes": 3924
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/scripts/collect-training-data.mjs",
+      "bytes": 11153
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/scripts/verify-training-data.mjs",
+      "bytes": 3278
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/seeds/codecheck-korean-verified.jsonl",
+      "bytes": 24613
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/stats.json",
+      "bytes": 921
+    },
+    {
+      "path": "work/training-data/codecheck-20260917/verification.json",
+      "bytes": 892
+    },
+    {
+      "path": "work/training-model/Qwen2.5-Coder-7B-Instruct-bnb-4bit/LICENSE",
+      "bytes": 11343
+    },
+    {
+      "path": "work/training-model/Qwen2.5-Coder-7B-Instruct-bnb-4bit/README.md",
+      "bytes": 8758
+    },
+    {
+      "path": "work/training-model/Qwen2.5-Coder-7B-Instruct-bnb-4bit/added_tokens.json",
+      "bytes": 632
+    },
+    {
+      "path": "work/training-model/Qwen2.5-Coder-7B-Instruct-bnb-4bit/config.json",
+      "bytes": 1246
+    },
+    {
+      "path": "work/training-model/Qwen2.5-Coder-7B-Instruct-bnb-4bit/generation_config.json",
+      "bytes": 265
+    },
+    {
+      "path": "work/training-model/Qwen2.5-Coder-7B-Instruct-bnb-4bit/merges.txt",
+      "bytes": 1671853
+    },
+    {
+      "path": "work/training-model/Qwen2.5-Coder-7B-Instruct-bnb-4bit/model.safetensors",
+      "bytes": 5547254632
+    },
+    {
+      "path": "work/training-model/Qwen2.5-Coder-7B-Instruct-bnb-4bit/source-manifest.json",
+      "bytes": 1847
+    },
+    {
+      "path": "work/training-model/Qwen2.5-Coder-7B-Instruct-bnb-4bit/special_tokens_map.json",
+      "bytes": 613
+    },
+    {
+      "path": "work/training-model/Qwen2.5-Coder-7B-Instruct-bnb-4bit/tokenizer.json",
+      "bytes": 7031863
+    },
+    {
+      "path": "work/training-model/Qwen2.5-Coder-7B-Instruct-bnb-4bit/tokenizer_config.json",
+      "bytes": 7512
+    },
+    {
+      "path": "work/training-model/Qwen2.5-Coder-7B-Instruct-bnb-4bit/vocab.json",
+      "bytes": 2776833
+    },
+    {
+      "path": "work/training-pilot/data/dataset.json",
+      "bytes": 1007
+    },
+    {
+      "path": "work/training-pilot/data/licenses/00096ca8571dfe8053db6b8b727c4111ed7b12a9381ca6c2c0b6e30462be0942.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/01cda7a62b65e1c4747a67b607cfe4d880a047759007ae3e7275728ef5794eb3.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/0659e1e6162aa3e64c8dfd51386c03ccdab964b32be7530393e1a0e6e5fc60b8.txt",
+      "bytes": 1088
+    },
+    {
+      "path": "work/training-pilot/data/licenses/06e769a9df92f5ad6d6017119aa121002346e2d1ca1496540e019b2f55b6657c.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/078a9cafade9fea4ba687d8cdb9237625d57503108c1dcb8c15a7f9f6bf7c798.txt",
+      "bytes": 1133
+    },
+    {
+      "path": "work/training-pilot/data/licenses/07f02f757bec9e78ea697fd19947cc25a99fa71969f9240cef948da4c624fbf6.txt",
+      "bytes": 14638
+    },
+    {
+      "path": "work/training-pilot/data/licenses/0831182b9d17462bbd4dbc0f38011ea411b51d59b2a380ff6624ad885f97760d.txt",
+      "bytes": 1133
+    },
+    {
+      "path": "work/training-pilot/data/licenses/0999065ac3c0382b74b72c8ed045143d2f0f07bfe1d2c9b06b81b1f9aabb4e18.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/09a3b88351828f43712739df8ed29ce8737fbcb79f8794677f596bdc9417b204.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/0b8ce66780c63d8567d2d841dfd35939d09c8d6d2e1eb07513dcb3fbd2f19069.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/0babdd67144fd7602948f63964e2da660690c8410620f825a1c66f77b36288c0.txt",
+      "bytes": 1110
+    },
+    {
+      "path": "work/training-pilot/data/licenses/0ced80651b70d49dea0c8f516af366c285b0fa587e7731b7230e201972e15069.txt",
+      "bytes": 14638
+    },
+    {
+      "path": "work/training-pilot/data/licenses/116df16e9c485eafd256e6437b68369cd92ad2f81ee0a053f08c109dc67c6131.txt",
+      "bytes": 1110
+    },
+    {
+      "path": "work/training-pilot/data/licenses/156c0033a93180962ef984fc6cef6b97ee85963ba27e8df2f4b0e4f04fa88bbc.txt",
+      "bytes": 14638
+    },
+    {
+      "path": "work/training-pilot/data/licenses/18ac0ebeb16f22cd196e39fa4a2d5b435bbd8af62865bf8d0f754eaf0b279726.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/1a237a7824e1716f422b3a26a66492a862a8c0c3952ed782cafbca03859ce8a9.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/1b923fa638c11d1ce0188ab54a62f9af6f26283499d6c484fec9ef90773cf515.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/1e17415d986d33a6e4e1ef83e5317af486a03a0853340dcb405bcfe29bc4b904.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/1fb7f821c25827d0db353c91c2022736eb8bb076ba017efcc3aa11b253b3cf57.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/21bf26e8de32d3f98dee1388b49826af595b51ef0e47d7cdf77cfcc4693ca8d6.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/22985ad36004d0dea7dada839fbbc1cdeca0dca27b8738cad701b815ba2f8c8b.txt",
+      "bytes": 14638
+    },
+    {
+      "path": "work/training-pilot/data/licenses/27bcc9a4e7df975b4cd88f2d33855f0c95ed9ad2f62d18ef8cb01e5a468ce288.txt",
+      "bytes": 1110
+    },
+    {
+      "path": "work/training-pilot/data/licenses/2ce77cd2b26e9783feeb83cb103b39dd5d9e6d096049bd12dcdaa29391a176df.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/2d25cd22cfaffa2b87a1120f44e5f5abe82fa582a5dcbee332d0953fea5eaa4c.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/30208650e421ec1a697006098ea56ca0e697416e67281c39e47b1a86b4662c75.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/311ccdb6b0d6ae31b72fcc210169c8967d14ba25ede4586af1d758cb24ba2651.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/32309092db3c200d564c3bf0c82a408d62831a49eed68180dbb5eb8dbe48728e.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/360ec98933a98afa9bf3eab38c53bfda682fe1c75ca311c656bac3947df4d776.txt",
+      "bytes": 1101
+    },
+    {
+      "path": "work/training-pilot/data/licenses/364ca7fcbe391cfd0fc015a7551e12b41ea5d18b8c1fe0bd8107bfa78d409a05.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/374f4b448e81aea3ea1d135ee313cc050f910a2623959f4c29dd5405d53a7259.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/3919fa2b08efe2b5909ac4d3e353237adaeda33da456ff995df0c260e6a8ab3b.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/397642002984a953984bb864b1a75cf4f8e0e42c9fc73d3dc899ed728219e15d.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/3ba6475c492b9e6ef3d0831414998773ed7d9f932e03d9efb7f95bc0da4e7c2e.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/3bf3cc01bd2c15611558434afb2ca29ec2519ee91b7161a3f52d9cf4fe43b62b.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/40a20ad885c93adf10369bc2b9d7ef7a7d31486b243cb3b18cbbff33d339c97a.txt",
+      "bytes": 14638
+    },
+    {
+      "path": "work/training-pilot/data/licenses/448d11dce0dafa906a052c4adaff5c7c1770a256ab63bcf56ad459a519e11703.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/47c00fdf7001698aecd471589a25db0ae865bbc79de643b6480a9ce3334d83ac.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/4b9c781a6115422b984d07f3aa638a8986f4fb88520fa2b0196a1ee28cb29035.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/4dab029fcadfd5be4e23726318acf579456d7ae0a441d4248fbf1f99dcf8c9d5.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/4e8f985f7a201be422d50f9cb26921d017cb9fa324b9556be677a6205801ef1d.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/4f1f5a448e3994e516523581e6b8d3442bc530626380f37871559b5b4baf1e67.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/4fb1374926c88ba799195194a1eb7407408ce61611a538d407b7031108d9a318.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/502aed113b3dac5cf33443896c4ccc5badb2a9d97d5a4c105a5b457d2d4032b1.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/511723b6f8f0a492bf2bcbaebb3fa42994cc0e19843409c33cd0bfd8b7c31c1f.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/5143cf46cb5c4d2a9293d7da86a2b87500017e2d28b2e01bd82942f5621b2f9d.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/5374da024bf3bd2cbb4dd0a69bb0a2235e7c7182fea67514ec8e4b5291eab134.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/565f06834f01d3d13e12a5b4f5d25a794022a4aa65d8b09567154275635f3356.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/5686ae5902d67614df04406c37c2f35ac410e8cff5e85294353a1771436db031.txt",
+      "bytes": 1110
+    },
+    {
+      "path": "work/training-pilot/data/licenses/56a2950befbb4b36929ddb937cf7acb4dbede9227533c9051a09bfdfde6d5140.txt",
+      "bytes": 1110
+    },
+    {
+      "path": "work/training-pilot/data/licenses/5b3d3b7edfc5d7f11620be6da1bcaaed422a578d720210151552adc5cdbcfed8.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/5c2d8f21e44640c37c55186a774a3e976f93ca594b7bb0499607788f2debb78f.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/5f8f27eaa88bac17b8d95bc2a8a3c5697ef1e16ff2866c3d322cd5e6ab205cec.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/5ffb3617a02a73387d907c3518394e2abbaa7e80ad3817375e692776ae24b544.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/609d5b1deb9c34a3e9922d1ea15301c7a77164eec20133b5656b78210e458102.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/6359f6446c448e000887b0bb71dbf86cd44985da7c8815648f4563ab765cb596.txt",
+      "bytes": 14638
+    },
+    {
+      "path": "work/training-pilot/data/licenses/65c1955dc88e70dcf03310cc0a2f21e036943ed03bbd8f23bc44f6b764ef0585.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/6694247ad37565f3037e4c1e8b6e02ef1b0e6c223789974b193150b675053cc6.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/66ec81beb6da92a1b9d94365ea88e5293dadc49274a6689e83525134f3030be2.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/698d32967a3ff415b9667c907686ed4c0a742c5411020de52e9298a42808baa0.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/6ab98484906251e80da551775edd36465cf8ad4f71844544fa311b099dd3549a.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/6c76314721a4ebef859fc3179847b651b66525148a01175c932914327125dcb7.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/71bd3faaa99a0f0323d648f79463a7cdf5eaa18347c341e5e9186723752fb16b.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/7410193daae42d1a261bce9d53f38fe6858e544246006e610daffcfed340af4c.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/76e94b22f918cd42771101f2a3b621cf2e9018ff0f8cfb666e6ba7c0cc20a28c.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/776a76ab3fbed2c7ae2a0fe4070bf5399394416df2b2daf3460493e3e36376a0.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/78df17a01aa62b5e360e43f6a762b9ce193877873a0ac8f64dbde4e10c46202a.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/7daf493700b9b728168c15e7cc465ab843b54b7218cc683ea876f7775429c957.txt",
+      "bytes": 11515
+    },
+    {
+      "path": "work/training-pilot/data/licenses/7ebf5b7414af2a390f1f070ee4afe623f77ae6ce6af59796c677aa34cbfafc48.txt",
+      "bytes": 14638
+    },
+    {
+      "path": "work/training-pilot/data/licenses/8100921afd8e0ec71fee26f9242a8a2c4bdd3328ee1fe1bf9d8bc561f857efa0.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/81c29c575b9dafb5bc278b7ff73c4ccaceeae06a45429ac37c89d9552292347a.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/82b15a8b8c0b51c5211f21aa6b6a3ff8c699a1be5b2f76a26fe18c38a54d9dc9.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/83033402767c96f66a62c92b5b149c6a7e6603c7e26f9367c167a923521abd71.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/833fc854ed02b16f4bda30694dcbc454c3a2762b3b4e34503364b9fb154cd7d0.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/83b35bb9b8bc1c02ffa0820b9dc9973f7f52724cae667f4bfb14bd55d10e6682.txt",
+      "bytes": 11515
+    },
+    {
+      "path": "work/training-pilot/data/licenses/84906640b2aa39bd8c9044bf71cbfb5676c887e7bdca5fced8eefacc6c09549c.txt",
+      "bytes": 1133
+    },
+    {
+      "path": "work/training-pilot/data/licenses/8699e805a74d7c9a2cf04151c837507838e6b8c06b5eeaab5521febc96a21de7.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/87ef5144c5ae9766ccaf059b870caf73a54a59a93e16305abbd8f948a24fb811.txt",
+      "bytes": 11515
+    },
+    {
+      "path": "work/training-pilot/data/licenses/8869b6da46b36181d713ce3d72be684efc558113197beaa8a3c374cf23f22ea8.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/8922b55f6b7d425d7f6241b9c133b0a4491f989881487a1e3bfa6e9ea2e159d6.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/89a27214c47ccc0884f665485d00bceafbd711fedda773353946a58e934e1a74.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/89f091dda35e87e3a493b6fefa50da832c217d4f738677ac2ff390ad6dca043f.txt",
+      "bytes": 1088
+    },
+    {
+      "path": "work/training-pilot/data/licenses/8e50fd0f5671ccb8fcf1807be1f583ecb56d690da627f667b5e8163c0fd848f9.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/9178a8e97550ca3475bc8a92886211d74b1f2c6f79a2e55a1f5f0398565aa943.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/94f5c2b80aa0f0670ab386ee06a8580d161143de7b1fbc1e366c7f914eba74ea.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/959621b4063bf24f689f106803c453b156c5eaa8f3222d0668fa93037b56e2fc.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/961b81ed371a11a45a529dde138b5fdd205f121ccf926359d91b864cf4b3e8d2.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/96ade7a4bf72c40155be30c2a0582feb1a00cb6bcb5b04c1007ab438c82d8319.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/9857e41d9bde44e7920a94cc9dd02a67bda65a64517d981240bdba201699253a.txt",
+      "bytes": 11515
+    },
+    {
+      "path": "work/training-pilot/data/licenses/98e4c6fce1c6ee57575a565ae632f1b7661b38ae291941b410245c609bf2b145.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/99cbd94cfd17621d8920fd0eef1d0b72daa2164fd865beb90bf2a9d71bf6a6b6.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/9aa78f4966e7ff0e45c8d285d85f99bfacc9bfea91e13493e5533767d5d31695.txt",
+      "bytes": 11515
+    },
+    {
+      "path": "work/training-pilot/data/licenses/9b69cada303de4a455d81d9f55ea83692a365207fdf2a0d162ef9d9a44f1f1f6.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/9b6c2276c20f20e2ec9ea15ed5b402b1e1858431ac9329cf328e95072be63117.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/9bf2a83e73bd21ad291c18c2eff278498ab84514de84127d880cbaa87873dacf.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/9cffaa2e164291500c75cac2a056761fc158946576ee3df546f5b6b86d9017c6.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/9dc804a6a4095cb772ee943aa74c8156e8a6609fde6b4a9cd08be5e00ce1368e.txt",
+      "bytes": 11515
+    },
+    {
+      "path": "work/training-pilot/data/licenses/9efd5ddcd94fed47e6f13a5df2e5e3a1861cf843a11c1f09ad1bf88e343ec029.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/a1b4a941cabf9c56d681e5c932f3f0c6bcc2ae7f19b46ef7c941f20243716e71.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/a37f8f3f400bd90d20ae07439e54970d36470e6652fef1f94513980cb0f09901.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/a5cb855fda7a82a4e14302d43f4536f6daa5e559b021acd5090cedd2d79a8348.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/a6db7e390c198fb0db4cd3225103b031578343e32ca55a731051a53c145162ee.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/a836c1cfc5ad8053a1f4e25403fe4b36786a4046f86c27d601bac7eee8537761.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/aa86a19d4f16237ee9d33d704f71545330d36bf08c1216225b05aa26d0010130.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/ab3a9ee13358f4269bb8b027448e08e76b6fac2e4c3905d490d0edb8c33a7831.txt",
+      "bytes": 11515
+    },
+    {
+      "path": "work/training-pilot/data/licenses/ac4ca8a1dccac8c6b95c5942774747b80ab851470d036eaef15c84156b2bf2f1.txt",
+      "bytes": 14638
+    },
+    {
+      "path": "work/training-pilot/data/licenses/b660f67db81d90baedd2bc7e6d42d2a209beee5bf43ef97bf6383f20966959cf.txt",
+      "bytes": 1110
+    },
+    {
+      "path": "work/training-pilot/data/licenses/ba5431a372daf0d02279b368e0f844c4c7f448c46838f402cd3f4fb31b9217f3.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/bac967598d1ce6eaf926d0d9d0b5b1e4c2fc37546d9559bc70b5bbd93d89ee77.txt",
+      "bytes": 11515
+    },
+    {
+      "path": "work/training-pilot/data/licenses/bb1dba6342f44c00927848afe84bc6839d0465e88508c5b9613ffa7edd818de5.txt",
+      "bytes": 11515
+    },
+    {
+      "path": "work/training-pilot/data/licenses/bc2723eeedc15c1329b1c76c4d20992a24bab38b21bcdfcf01122e83310163b3.txt",
+      "bytes": 1110
+    },
+    {
+      "path": "work/training-pilot/data/licenses/c253faef6de57f45a43924bae4c1470ff9ac70b4de11f5c95366e26cc1994c9e.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/c29db05ee9362442c959cf97847ac0b8efa254f461ea70545d4096b85c7b56aa.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/c403f5b1487cb9c3c419f4f39c475b96f6ab9824148552067242b6549d98628e.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/c4184baef012da33cb3064b7e78334530956e3a95d20c01116e4e3cc9de86a64.txt",
+      "bytes": 11515
+    },
+    {
+      "path": "work/training-pilot/data/licenses/c42cb4679af467b26086722fa53c623311c901b2fb6516ae36ae502af2ef1f48.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/c43ee8c9cf95d5aff3702302cccf8f94d5c186999a2ab0b27350943979a24ea4.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/c4d80bd9eca1eb05861280f5de41ca30deafed80bce87541044623acac6adabf.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/c517e436ae655f267ffb417722ee4bd904159e7d0354c7a983ac340a0fa1a473.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/c581b25bdbdef7a226f3e5579bb2c7d1fd5e328f16d0774db910284ff3357297.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/c69c0143fee4e372604020579e8056f262801b9e8811b264f619d3fa1cc7cee6.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/c986ab832d0dbeb7760b00c8d46f327dc52b538e176807a4f36499edc4429533.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/ca526f2dbcbd0dc515d4db92b5bb877cf59e55f71e3b9b9e08dd62856157d5b1.txt",
+      "bytes": 1088
+    },
+    {
+      "path": "work/training-pilot/data/licenses/cb34ae1f0c12b6f6ed285ff343022d2e6b19dae782b365d1c7c7270bb47524be.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/cb80b1e67b6726912e6dce5a847a0366a7434eca25e7e08eeefc9b753c2ae3e9.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/cc223585c3c8b4847163481bfa68ffb528a5e89f59de44cc5676154f42deec83.txt",
+      "bytes": 1088
+    },
+    {
+      "path": "work/training-pilot/data/licenses/cc826b44d71ca2ccd5899cc1495fdb33d3b7639e8b873d6b0b44f86671c8fc3a.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/d039abeebae1809ca4349361bc32169f8a0aa04d1582bbd868925d01a118c12f.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/d055d7a100ab1e1f1edc185c7c31935d3ccf834edc766c6b2c7cf46590a6a5b7.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/d118685c4fda1df9569cc5a30998d767ecde6d1b35e966a3acf01a41a5835dd5.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/d1ce6a14a7870eadd27f8f703e944a3acc2135d69189557d7fbf1b0e9225f2c3.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/d30dbd998c181c609270b3900c879b68066ca0f0c22f71f71f550e3a2b9e7a1c.txt",
+      "bytes": 1110
+    },
+    {
+      "path": "work/training-pilot/data/licenses/d3aed525e2f2b5e245cb239f22b4c2f3931c4891ae18c01c1f7ed6124253550a.txt",
+      "bytes": 1110
+    },
+    {
+      "path": "work/training-pilot/data/licenses/d3e93b3eb32c8bea2df34438d25181c789b90cdaf21cfc902395b829f7727eb2.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/e176799de5178914bf9e0aeee5df99e434ea4f4911005c45533ce37abd4a70ec.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/e681519ae6a3b1a4076460d8bc1882d39d5ef2d2a78701aa29f2945ba5e53903.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/e8c70696156c2f0e1c488994cccef6771cb2b595ca3296db2d559e6a5dd24756.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/ea90a870a68026eac1ff090386ad2f13f5639fd948ca68cc00aa95c77747f8d0.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/eae388a0f7857f29a443659d2ff0fac386eb6b50c1dc45659dbdb6b81fcdc97d.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/ec4e99b8a6d79ed662046675b70b448d8f0fe6f9eb504b88c4b22c906ea23129.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/ed1118ea724510ca5b246879dbdddba82e7370a5464c4b1d6d59f8be30a5df43.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/ef0549bc05922319e2c8acf7f81bf56dbd33f70e4d93e37ce17f9a477390bd38.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/ef1e45c2d6c3ad37a4434d96e39b130ab47cebb7630506b71edf36da3377f8c7.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/ef379425e7958af5a977926e5ee91853f2d862a207559134fd04c10eb438e92a.txt",
+      "bytes": 1096
+    },
+    {
+      "path": "work/training-pilot/data/licenses/f2ec6797feda3264389feb33df734e9d6230081f40c1a5a4578819819edb1a5f.txt",
+      "bytes": 11515
+    },
+    {
+      "path": "work/training-pilot/data/licenses/f5f9b85c9a44735c84eb989ca5f8d3e057d202b0a06ff10f5203f58c41323420.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/f957abae039d88bca5ed837ebbb56504cde07c70e6db5c59ec7345fd51b897da.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/licenses/fe53c78952b87296cd95adbaa864c7b6ec45f0d8a1c6e3a526277dcdc4fed16c.txt",
+      "bytes": 1097
+    },
+    {
+      "path": "work/training-pilot/data/licenses/fe7098a7cd90f5644d9c433ce56543a4f83b0167111382f2dd48a9b0a01ca473.txt",
+      "bytes": 1051
+    },
+    {
+      "path": "work/training-pilot/data/train.jsonl",
+      "bytes": 1161921
+    },
+    {
+      "path": "work/training-pilot/data/validation.jsonl",
+      "bytes": 230335
+    },
+    {
+      "path": "work/training-pilot/export/LICENSE",
+      "bytes": 11343
+    },
+    {
+      "path": "work/training-pilot/export/README.md",
+      "bytes": 4574
+    },
+    {
+      "path": "work/training-pilot/export/source-manifest.json",
+      "bytes": 1847
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0008/README.md",
+      "bytes": 5416
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0008/adapter_config.json",
+      "bytes": 1010
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0008/adapter_model.safetensors",
+      "bytes": 10107280
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0008/added_tokens.json",
+      "bytes": 657
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0008/complete.json",
+      "bytes": 106
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0008/merges.txt",
+      "bytes": 1671853
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0008/special_tokens_map.json",
+      "bytes": 644
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0008/tokenizer.json",
+      "bytes": 11422086
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0008/tokenizer_config.json",
+      "bytes": 7759
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0008/training-state.pt",
+      "bytes": 20287043
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0008/vocab.json",
+      "bytes": 2776833
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0016/README.md",
+      "bytes": 5416
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0016/adapter_config.json",
+      "bytes": 1010
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0016/adapter_model.safetensors",
+      "bytes": 10107280
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0016/added_tokens.json",
+      "bytes": 657
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0016/complete.json",
+      "bytes": 107
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0016/merges.txt",
+      "bytes": 1671853
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0016/special_tokens_map.json",
+      "bytes": 644
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0016/tokenizer.json",
+      "bytes": 11422086
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0016/tokenizer_config.json",
+      "bytes": 7759
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0016/training-state.pt",
+      "bytes": 20287043
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0016/vocab.json",
+      "bytes": 2776833
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0024/README.md",
+      "bytes": 5416
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0024/adapter_config.json",
+      "bytes": 1010
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0024/adapter_model.safetensors",
+      "bytes": 10107280
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0024/added_tokens.json",
+      "bytes": 657
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0024/complete.json",
+      "bytes": 107
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0024/merges.txt",
+      "bytes": 1671853
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0024/special_tokens_map.json",
+      "bytes": 644
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0024/tokenizer.json",
+      "bytes": 11422086
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0024/tokenizer_config.json",
+      "bytes": 7759
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0024/training-state.pt",
+      "bytes": 20287043
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0024/vocab.json",
+      "bytes": 2776833
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0032/README.md",
+      "bytes": 5416
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0032/adapter_config.json",
+      "bytes": 1010
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0032/adapter_model.safetensors",
+      "bytes": 10107280
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0032/added_tokens.json",
+      "bytes": 657
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0032/complete.json",
+      "bytes": 107
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0032/merges.txt",
+      "bytes": 1671853
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0032/special_tokens_map.json",
+      "bytes": 644
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0032/tokenizer.json",
+      "bytes": 11422086
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0032/tokenizer_config.json",
+      "bytes": 7759
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0032/training-state.pt",
+      "bytes": 20287043
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0032/vocab.json",
+      "bytes": 2776833
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0040/README.md",
+      "bytes": 5416
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0040/adapter_config.json",
+      "bytes": 1010
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0040/adapter_model.safetensors",
+      "bytes": 10107280
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0040/added_tokens.json",
+      "bytes": 657
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0040/complete.json",
+      "bytes": 107
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0040/merges.txt",
+      "bytes": 1671853
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0040/special_tokens_map.json",
+      "bytes": 644
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0040/tokenizer.json",
+      "bytes": 11422086
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0040/tokenizer_config.json",
+      "bytes": 7759
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0040/training-state.pt",
+      "bytes": 20287043
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0040/vocab.json",
+      "bytes": 2776833
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0048/README.md",
+      "bytes": 5416
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0048/adapter_config.json",
+      "bytes": 1010
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0048/adapter_model.safetensors",
+      "bytes": 10107280
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0048/added_tokens.json",
+      "bytes": 657
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0048/complete.json",
+      "bytes": 107
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0048/merges.txt",
+      "bytes": 1671853
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0048/special_tokens_map.json",
+      "bytes": 644
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0048/tokenizer.json",
+      "bytes": 11422086
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0048/tokenizer_config.json",
+      "bytes": 7759
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0048/training-state.pt",
+      "bytes": 20287043
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0048/vocab.json",
+      "bytes": 2776833
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0056/README.md",
+      "bytes": 5416
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0056/adapter_config.json",
+      "bytes": 1010
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0056/adapter_model.safetensors",
+      "bytes": 10107280
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0056/added_tokens.json",
+      "bytes": 657
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0056/complete.json",
+      "bytes": 107
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0056/merges.txt",
+      "bytes": 1671853
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0056/special_tokens_map.json",
+      "bytes": 644
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0056/tokenizer.json",
+      "bytes": 11422086
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0056/tokenizer_config.json",
+      "bytes": 7759
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0056/training-state.pt",
+      "bytes": 20287043
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0056/vocab.json",
+      "bytes": 2776833
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0064/README.md",
+      "bytes": 5416
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0064/adapter_config.json",
+      "bytes": 1010
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0064/adapter_model.safetensors",
+      "bytes": 10107280
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0064/added_tokens.json",
+      "bytes": 657
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0064/complete.json",
+      "bytes": 107
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0064/merges.txt",
+      "bytes": 1671853
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0064/special_tokens_map.json",
+      "bytes": 644
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0064/tokenizer.json",
+      "bytes": 11422086
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0064/tokenizer_config.json",
+      "bytes": 7759
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0064/training-state.pt",
+      "bytes": 20287043
+    },
+    {
+      "path": "work/training-pilot/run-001/checkpoint-0064/vocab.json",
+      "bytes": 2776833
+    },
+    {
+      "path": "work/training-pilot/run-001/metrics.jsonl",
+      "bytes": 9450
+    },
+    {
+      "path": "work/training-pilot/run-001/run-config.json",
+      "bytes": 1716
+    },
+    {
+      "path": "work/training-pilot/run-001/status.json",
+      "bytes": 1319
+    }
+  ],
+  "redactions": [
+    {
+      "path": "work/training-data/codecheck-20260917/raw/commitpackft/javascript.jsonl",
+      "matches": 8,
+      "note": "Upstream receipts contain original hashes; archive bytes have been redacted."
+    }
+  ],
+  "excluded": [
+    ".env and credentials",
+    "user sessions and browser profiles",
+    "server logs",
+    "node_modules and Python venv",
+    "temporary installers/caches",
+    "Python bytecode"
+  ],
+  "format": "Concatenate parts in listed order to obtain a plain tar archive."
+}

@@ -30,3 +30,7 @@ python scripts/restore-archive.py --assets C:/Downloads/CodeCheck --destination 
 Qwen2.5-Coder 7B 기반 QLoRA 시험 학습 128건 / 64스텝 완료. 검증 16건 loss 0.20145 → 0.15712. 전체 80,960건 학습 및 서비스 모델 교체는 아직 수행하지 않았습니다. 현재 서비스는 원래 Ollama 모델을 사용합니다.
 
 Qwen·Ollama·학습 소스 등 제3자 파일에는 각 원본 라이선스가 적용됩니다. `artifacts/Qwen-LICENSE`, 모델 출처 manifest, 수집 자료 내 LICENSE/NOTICE를 함께 보관합니다. 서비스 설치 및 사용은 [루트 README](../README.md), [학습 안내](../training/README.md), [학습 결과](../outputs/AI-1차학습-결과.md)를 참고하세요.
+
+## 보관본 검증 기록
+
+전체 tar는 13,221,918,720바이트(약 13.22GB), 13개 분할 파일, 779개 파일입니다. 수집 원본의 자격 증명 패턴 8곳을 삭제 표시로 치환했습니다. 원본 파일은 로컬에 그대로 보존합니다. 정상 분할 복원, 손상 파일 거부, 상위 경로 탈출 거부를 확인했습니다. 복원 시 분할 파일 외에 결합 임시 파일과 복원 결과를 위해 약 27GB의 추가 여유 공간이 필요합니다. Ollama MIT 원문은 Ollama-LICENSE, 묶인 구성요소 고지는 보관본의 .local-ai/runtime/lib/ollama에 있습니다.

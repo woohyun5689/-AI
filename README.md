@@ -6,7 +6,7 @@
 
 ## 오늘 작업 전체 보관
 
-서비스 소스, 로컬 AI, 학습 자료 및 실제 QLoRA 학습 결과를 함께 정리했습니다. **[전체 파일 구성·다운로드·복원 안내](artifacts/README.md)**에서 확인하세요. 모델과 데이터 등 대용량 파일은 GitHub 릴리스에 분리합니다. [학습 결과](outputs/AI-1차학습-결과.md)와 [재학습 안내](training/README.md)를 포함합니다.
+서비스 소스, 로컬 AI, 학습 자료 및 실제 QLoRA 학습 결과를 함께 정리했습니다. [전체 파일 구성·다운로드·복원 안내](artifacts/README.md)에서 확인하세요. 모델과 데이터 등 대용량 파일은 GitHub 릴리스에 분리합니다. [학습 결과](outputs/AI-1차학습-결과.md)와 [재학습 안내](training/README.md)를 포함합니다.
 
 ## 서비스용 AI — Windows
 
@@ -107,9 +107,9 @@ npm run start
 
 | 설정 | 기본값 / 동작 |
 |---|---|
-| `AI_MODE` | `demo`: 준비된 예제 계획. `live`: 사용자가 요청할 때 Responses API 사용 |
-| `OPENAI_API_KEY` | 비어 있으면 실제 AI 분석 불가. 서버 환경변수에서만 읽음 |
-| `OPENAI_MODEL` | 비어 있으면 실제 AI 분석 불가. 모델 이름을 자동 선택하지 않음 |
+| `AI_MODE` | `demo`: 준비된 예제 계획. `local`: 서버 Ollama 모델 사용. `live`: 사용자가 요청할 때 Responses API 사용 |
+| `OPENAI_API_KEY` | `live` 모드에서 필요. `local` 모드는 외부 키 없이 동작. 서버 환경변수에서만 읽음 |
+| `OPENAI_MODEL` | `live` 모드에서 필요. 로컬 모델 이름은 `LOCAL_AI_MODEL`로 설정 |
 | `APP_MODE` | `local`: 루프백 바인딩. `public`: 공개 출처 검증 |
 | `CUSTOM_EXECUTION_MODE` | `browser`: Windows + Node.js, Chromium 샌드박스. `docker`: 별도 컨테이너 실행 |
 | `ALLOW_CUSTOM_EXECUTION` | `false`: 사용자 코드 실행 차단. `true`: 선택한 실행 환경 점검 성공 시 활성화 |
@@ -120,7 +120,7 @@ npm run start
 | `MAX_AI_INPUT_CHARS` | AI 요청 데이터 최대 60,000자 |
 | `PUBLIC_ORIGIN` | 공개 HTTPS 원본 출처. 미설정 시 HOST·PORT의 HTTP 출처 |
 
-### 실제 AI 연결
+### 외부 API 연결 (`live` 모드)
 
 `.env`에 `AI_MODE=live`, 서버용 키, 해당 계정에서 사용 가능한 **Responses API 및 Structured Outputs 지원 모델**을 직접 설정하고 서버를 재시작합니다. 모델 이름을 추측하거나 존재하지 않는 기본값을 넣지 않습니다.
 
@@ -185,7 +185,7 @@ JSON/Markdown 다운로드에는 해당 실행의 해시·버전·계획·결과
 
 ## 공개 배포 구조
 
-**자동 배포, Git push, 결제, 키 등록을 수행하지 않았습니다.** 공개 배포는 별도 운영 결정입니다.
+**이 저장소에는 소스와 AI 학습 보관본을 업로드했습니다. 실제 운영 서버로의 자동 배포, 결제, 키 등록은 수행하지 않았습니다.** 공개 배포는 별도 운영 결정입니다.
 
 프런트엔드 정적 호스팅만으로 전체 서비스가 동작하지 않습니다. Node/Express API 서버, Chromium이 가능한 비루트 실행 서버, 비공개 디스크, 프로세스 관리가 필요합니다. 같은 출처의 HTTPS 리버스 프록시 뒤에서 빌드된 `npm run start`를 실행하세요.
 
